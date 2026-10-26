@@ -1,6 +1,6 @@
 # 2026年下半年计算机顶会信息报告
 
-> 自动生成时间：2026-10-19 03:37:05
+> 自动生成时间：2026-10-26 03:34:42
 > 数据来源：arXiv（预印本检索）、OpenAlex（机构补全）
 
 ---
@@ -143,21 +143,21 @@
 
 | # | 标题 | 作者 | arXiv |
 |---|------|------|-------|
-| 1 | Splat2Act: From Captured Scenes to Personalized VLA Manipula... | Xiaomeng Ye, Krishna Jaganathan, Gyubeum... | [2610.13945v1](https://arxiv.org/abs/2610.13945v1) |
-| 2 | Noise Space Learning for VLA Adaptation | Junjie Lu, Chuheng Zhang, Yucen Wang, Yu... | [2610.13943v1](https://arxiv.org/abs/2610.13943v1) |
-| 3 | Chronos Policy: Learning Robot Policies on Physical Time | Changhao Wang, Jaden Clark, Shuran Song | [2610.13929v1](https://arxiv.org/abs/2610.13929v1) |
-| 4 | Beyond the Snowflakes: Disentangling Weather Effects from Co... | Yiming Yang, Jeremy P. Bos | [2610.13891v1](https://arxiv.org/abs/2610.13891v1) |
-| 5 | Tracking the Invisible: Self-Supervised Wheel Track Detectio... | Yiming Yang, Jeremy P. Bos | [2610.13872v1](https://arxiv.org/abs/2610.13872v1) |
-| 6 | BT-Agent: Deploying Onboard Robot Agents with Behavior Trees... | Fabio Hübel, Adam Lilja, Yue Yin, Siming... | [2610.13862v1](https://arxiv.org/abs/2610.13862v1) |
-| 7 | HorizonNav: Geometry-Guided Video Diffusion for Anticipatory... | Hajira Amjad, Valerii Serpiva, Viachesla... | [2610.13849v1](https://arxiv.org/abs/2610.13849v1) |
-| 8 | Mapless, Stabilizing, and Anti-Stuck Flipper Control for Art... | Valentýn Číhala, Pavel Sarga, Martin Pec... | [2610.13838v1](https://arxiv.org/abs/2610.13838v1) |
-| 9 | MC-EvoBench: Auditing Experience-Driven Self-Improvement in ... | Jingwei Song, Zhisheng Chen, Bingfan Zen... | [2610.13829v1](https://arxiv.org/abs/2610.13829v1) |
-| 10 | Dream to Remember: Continual Steering of Generalist Robot Po... | Bahey Tharwat, Iman Nematollahi, Marvin ... | [2610.13816v1](https://arxiv.org/abs/2610.13816v1) |
-| 11 | When LiDAR Fades, Radar Takes Over: LiDAR Reliability-Aware ... | Moumita Mukherjee, Avijit Banerjee, Anto... | [2610.13788v1](https://arxiv.org/abs/2610.13788v1) |
-| 12 | MARGoS: A Configuration-Driven Platform for Reproducible MAR... | Tom Philipp Backert, Mohammad D. Soorati... | [2610.13772v1](https://arxiv.org/abs/2610.13772v1) |
-| 13 | SmolWAM: A Latent World-Action Model for Robotic Manipulatio... | Timi Owolabi, Hikmah Olawore, Frances Ad... | [2610.13740v1](https://arxiv.org/abs/2610.13740v1) |
-| 14 | LAPT-Scale: Scaling Embodied Policies with Latent Action Pre... | Zhiyuan Xiang, Peidong Liu, Mingyang Li,... | [2610.13732v1](https://arxiv.org/abs/2610.13732v1) |
-| 15 | Towards a Unified Taxonomy of Agricultural Harvesting Techno... | Renato Cristiano Torres, Fabiano Mariath... | [2610.13688v1](https://arxiv.org/abs/2610.13688v1) |
+| 1 | SceneBloom: Agentic Indoor Environment Generation with Reali... | Yuhan Liu, Lianhui Qin, Shenji Wan | [2610.32978v1](https://arxiv.org/abs/2610.32978v1) |
+| 2 | RobustRLlib: A Unified Library and Benchmark for Robust Rein... | Xi Chen, Fengqi Hu, Zeyu Shen, Jiaying X... | [2610.32971v1](https://arxiv.org/abs/2610.32971v1) |
+| 3 | DexPort: A Hand-Held Skill Interface for Dexterous Hand Data... | Amber Xie, Jiawei Fu, Xiaofeng Guo, Carm... | [2610.32969v1](https://arxiv.org/abs/2610.32969v1) |
+| 4 | ViT-H: Generative Video-To-Humanoid Control with Motion Trac... | Zimo He, Tianyi Bian, Zizhong Yang, Hong... | [2610.32966v1](https://arxiv.org/abs/2610.32966v1) |
+| 5 | RynnUnify: Towards Unified Embodied Brain | Minghao Zhu, Bohan Hou, Kun Xiang, Zixua... | [2610.32965v1](https://arxiv.org/abs/2610.32965v1) |
+| 6 | Robotic Optical Coherence Tomography-Guided Geometric Modeli... | Chaoyu Zhang, Guangshen Ma, Mark Draelos | [2610.32961v1](https://arxiv.org/abs/2610.32961v1) |
+| 7 | If at First You Don't Succeed, Backtrack: Lightweight Recove... | Thomas Landeg, Thierry Tambe | [2610.32941v1](https://arxiv.org/abs/2610.32941v1) |
+| 8 | HoloBoxing: A Simple Recipe for Humanoid Boxing with 7 Minut... | Xihan Ma, Bo Zhang, Boxiong Li, Yuhan Ba... | [2610.32909v1](https://arxiv.org/abs/2610.32909v1) |
+| 9 | When Human Corrections Travel: Safety in Federated VLA Adapt... | Vigneshwaran Subbaraju, Obaidullah Zalan... | [2610.32888v1](https://arxiv.org/abs/2610.32888v1) |
+| 10 | Regularised RL improves sim-to-real transfer | Danilo Vucetic, Mohamad H. Danesh, Flore... | [2610.32855v1](https://arxiv.org/abs/2610.32855v1) |
+| 11 | Predictive Long-Horizon Progress Modeling with Action-Aware ... | Tianchi Xu, Yalin Zheng, Yangxin Zhu, Ru... | [2610.32776v1](https://arxiv.org/abs/2610.32776v1) |
+| 12 | Semantic Representation for Agentic Self-Play in Automated L... | Yves Delley, John Coller, Zachary Cutts,... | [2610.32755v1](https://arxiv.org/abs/2610.32755v1) |
+| 13 | Adaptive World-Models for Anomaly Recognition (AWARE): A Fra... | Luke Beddow, George Mavroghenis, Rodrigo... | [2610.32742v1](https://arxiv.org/abs/2610.32742v1) |
+| 14 | Conditional Neural Processes for Self-Supervised Goal Discov... | Marco Gabriele Fedozzi, Yukie Nagai, Fra... | [2610.32688v1](https://arxiv.org/abs/2610.32688v1) |
+| 15 | Retiming Robot Demonstrations with a Learned Speed Prior | Seungyong Moon, Deokjae Lee, Hansang Lee... | [2610.32676v1](https://arxiv.org/abs/2610.32676v1) |
 
 ---
 
