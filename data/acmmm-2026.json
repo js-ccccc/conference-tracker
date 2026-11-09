@@ -13,6 +13,871 @@
   "notification_date": null,
   "papers": [
     {
+      "title": "SPDMX: Large-Scale Open Stem Audio From Symbolic Music",
+      "authors": [
+        {
+          "name": "Phillip Long",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Eduardo Escoto",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Julian McAuley",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Zachary Novack",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        }
+      ],
+      "abstract": "Large public datasets have driven recent progress in machine learning, from text and vision to speech and general audio. Music remains an outlier, as copyright blocks redistribution of training audio, while many modern tasks need individual stems rather than mixtures. Existing multitrack resources trade off realism, scale, and licensing, while synthetic alternatives rely on proprietary VSTs or naive open rendering that yields weak stems. We introduce SPDMX, a listening-guided rendering of public-domain PDMX scores into an openly-licensed stem corpus with aligned scores and an open render pipeline: $253{,}982$ songs, $490{,}159$ mono stems, and $5{,}469$ song-hours at $44.1$ kHz under CC BY 4.0, with paired MIDI and identifiers linking to PDMX metadata. $88{,}403$ songs ($34.8\\%$; $2{,}734$ song-hours) provide multitrack supervision. To our knowledge, this is the largest openly-licensed synthetic multitrack subset by song-hours, enabling source separation, stem-conditioned synthesis, MIDI-to-audio, transcription, and joint symbolic-audio modeling. We release the corpus, metadata, and open pipeline for reuse on other symbolic collections. Demos and experimental notes are on the project page.\n\n[提交时间: 2026-11-06; 分类: cs.SD, cs.AI, cs.LG, cs.MM, eess.AS]",
+      "url": "https://arxiv.org/abs/2611.09140v1",
+      "award": null,
+      "source": "arxiv",
+      "paper_id": "2611.09140v1",
+      "is_domestic": false,
+      "has_tsinghua": false,
+      "has_peking": false
+    },
+    {
+      "title": "UniMore: Fine-Grained Supervision for Unified Understanding and Generation",
+      "authors": [
+        {
+          "name": "Haoyue Bai",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Yinyi Luo",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Yicheng He",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Qingsong Wen",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Sharon Li",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Jindong Wang",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        }
+      ],
+      "abstract": "Unified multimodal models combine image understanding and generation within one system, creating an opportunity to improve both capabilities through paired image--text supervision. We examine the outputs of a pretrained unified model in both directions and observe a loss of specificity: generated images can contain the requested objects with incorrect attributes, while captions identify a scene without expressing its distinguishing details. These failures call for supervision that specifies both the visual content to realize and the descriptive differences to distinguish. We propose UniMore, a post-training method that derives these complementary learning tasks from the fine-grained content of image--text pairs. The generation route predicts grounded crops from their corresponding phrases, matching the scope of the condition and visual target while using the native visual objective. The understanding route combines positive-caption fitting with ranking against captions that omit or alter details, conditioned on the full image. The two routes are optimized independently, and their learned updates are combined into a single unified model without changing its inference procedure. Experiments show gains across multiple understanding and generation benchmarks.\n\n[提交时间: 2026-11-06; 分类: cs.MM, cs.CV]",
+      "url": "https://arxiv.org/abs/2611.08996v1",
+      "award": null,
+      "source": "arxiv",
+      "paper_id": "2611.08996v1",
+      "is_domestic": false,
+      "has_tsinghua": false,
+      "has_peking": false
+    },
+    {
+      "title": "Refer-CityFlow and M3Track: A Benchmark Dataset and Reference Framework for Language-Driven Multi-Target Multi-Camera Tracking",
+      "authors": [
+        {
+          "name": "Phuong T. Nguyen",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Hao Vo",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Tam Bang",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Hoang K. Tran",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Hoang-Minh Dau",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Mahshid Malazizi",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Tuan-Anh Hoang",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Mina Sartipi",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Thanh-Nam Doan",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Ngan Le",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Hoang H. Nguyen",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        }
+      ],
+      "abstract": "Referring multi-object tracking enables users to specify targets through natural language, but existing Refer-MOT benchmarks primarily focus on single-camera settings. We formalize Referring Multi-Target Multi-Camera Tracking (Refer-MTMCT), where free-form queries specify identity-consistent trajectories to be recovered across a network of sequential, sparse-overlap cameras. We introduce Refer-CityFlow, a benchmark built on CityFlow's global cross-camera identity annotations and augmented with language queries requiring joint language grounding, cross-camera association, and spatio-temporal reasoning. Refer-CityFlow covers 96 videos from 40 roadside cameras with 660+ identity-consistent cross-camera trajectories, 4,362 trajectory-level descriptions, and 7,699 queries, including 1,699 real-user queries collected from 50 participants. Reference experiments on the four-camera Scenario 02 show that single-camera referring trackers reach 14.95-18.28 HOTA on real-user queries, while the evaluated cross-view method achieves about 0.05 HOTA in direct transfer. To establish reference performance, we provide M3Track, a modular multimodal reference framework in which a large language model (LLM)-based agent orchestrates interchangeable detection, tracking, and cross-camera association modules. M3Track reaches 44.10 HOTA and 65.40 IDF1 on the same real-user query set. The project repository is available at https://github.com/phuongnguyen194/Refer-CityFlow-and--M3Track.\n\n[提交时间: 2026-11-06; 分类: cs.CV, cs.MM]",
+      "url": "https://arxiv.org/abs/2611.08976v1",
+      "award": null,
+      "source": "arxiv",
+      "paper_id": "2611.08976v1",
+      "is_domestic": false,
+      "has_tsinghua": false,
+      "has_peking": false
+    },
+    {
+      "title": "EDGAR: Efficient Diffusion-Driven Gaussian Avatar Refinement via Synthetic Failure",
+      "authors": [
+        {
+          "name": "Kwan Yun",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Minhyeok Bang",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Colette Suhjung Koo",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Junyong Noh",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        }
+      ],
+      "abstract": "Recent advances in Gaussian splatting have enabled efficient and photorealistic head avatar reconstruction, yet monocular video-based or image-based methods still suffer from under-constrained geometry and texture, leading to artifacts such as blurring, stretching, and temporal instability. We present EDGAR (Efficient Diffusion-Driven Gaussian Avatar Refinement), a conditional diffusion framework designed to enhance the quality of Gaussian avatars by correcting artifacts while preserving identity fidelity. To train EDGAR, we construct EDGAR-SET, a hybrid triplet dataset composed of real-captured and synthetic-rendered samples, which simulates realistic Gaussian avatar failure cases by pairing degraded renderings with ground-truth and reference images. EDGAR refines degraded frames through a fusion block that injects identity features extracted by the self-supervised Sapiens model into a one-step diffusion backbone, enabling effective artifact removal without sacrificing efficiency. Our EDGAR model incorporates a Mixture-of-Experts (MoE) architecture to address diverse degradation types and severity levels. The refined multi-view renderings are subsequently used as pseudo-targets to optimize a single underlying Gaussian avatar, so that the final avatar can be rendered without applying EDGAR to every output frame. Experiments on three different Gaussian avatar reconstruction methods, each evaluated under three different settings, show improvements in both perceptual and reconstruction measures over the raw outputs and an SDEdit-style refinement baseline. In addition, cross-view evaluation demonstrates improved calibrated consistency, while tests under large yaw and open-mouth expressions verify robustness under extreme settings. These results collectively indicate a useful operating regime for recoverable appearance artifacts. The code is available at https://kwanyun.github.io/edgar/\n\n[提交时间: 2026-11-05; 分类: cs.GR, cs.CV, cs.LG, cs.MM]",
+      "url": "https://arxiv.org/abs/2611.07909v1",
+      "award": null,
+      "source": "arxiv",
+      "paper_id": "2611.07909v1",
+      "is_domestic": false,
+      "has_tsinghua": false,
+      "has_peking": false
+    },
+    {
+      "title": "DiaHeads: Jointly Generating Coordinated 3D Dialogue Heads with Non-verbal Cues from Dual Audio",
+      "authors": [
+        {
+          "name": "Jiahe Wang",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Yuxin Wang",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Xin Yun",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Binyan Chen",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Tong Pan",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Zhenjie Liu",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Shangfei Wang",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        }
+      ],
+      "abstract": "Audio-driven 3D head animation has made considerable progress in generation realism, yet generating coordinated behavior for two-person dialogue remains difficult, because current dialogue head generation methods overlook the modeling of non-verbal behavior semantics between the two participants. To address this limitation, we present DiaHeads, a framework that generates the behavior of both participants jointly. The two audio streams are concatenated and decoded together, so each participant's motion is conditioned on the other, which makes the interaction part of the generation itself. We further introduce four discrete non-verbal cues, gaze-on, head shaking, nodding, and smiling, and fuse them with the continuous parameters in a shared latent space through a product-of-experts posterior. These cues carry the interaction semantics and constrain how the continuous motion is generated. A flow-based prior over the shared latent variable replaces the standard Gaussian prior and makes the latent motion temporally dependent. These designs therefore yield coordinated 3D dialogue heads. To support this task we build CANDOR-FG, a dialogue corpus derived from CANDOR and augmented with synchronized FLAME parameters and 3D gaze for both interlocutors. Experiments on CANDOR-FG show that DiaHeads achieves competitive per-participant fidelity and substantial gains in interpersonal coordination over single-speaker and dyadic baselines. In addition, ablations confirm that joint generation, the flow-based prior, and multi-cue supervision are the sources of this coordination. Finally, a user study shows that the advantage of DiaHeads comes from perceived interactional coordination rather than from raw motion fidelity alone.\n\n[提交时间: 2026-11-04; 分类: cs.MM]",
+      "url": "https://arxiv.org/abs/2611.06970v1",
+      "award": null,
+      "source": "arxiv",
+      "paper_id": "2611.06970v1",
+      "is_domestic": false,
+      "has_tsinghua": false,
+      "has_peking": false
+    },
+    {
+      "title": "Entropogram-guided Visual Realignment Decoding: Capturing the Rhythm of Multimodal Reasoning",
+      "authors": [
+        {
+          "name": "Jiaqi Deng",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Zhe Fu",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Yakun Chen",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Dichang Zhang",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Zonghan Wu",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Xiaoshui Huang",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Huan Huo",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Guandong Xu",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        }
+      ],
+      "abstract": "Multimodal large language models (MLLMs) have demonstrated remarkable progress on cross-modal reasoning tasks, yet they continue to suffer from hallucinations in long-chain reasoning processes. In this work, we revisit hallucination in MLLMs from the perspective of reasoning generation dynamics. We argue that entropy is not merely a static measure of uncertainty but a structured signal that reflects how modality information is integrated throughout decoding. Through systematic analysis, we identify two characteristic entropy patterns associated with hallucination behaviors: (1) a generally high-confidence regime corresponds to premature convergence to inappropriate multimodal interactions; and (2) local abrupt entropy transitions are associated with reasoning instability and hallucination onset. Building on these observations, we propose an entropy-aware self-introspective framework for MLLM reasoning. Our method continuously tracks entropy dynamics during decoding and performs targeted visual re-alignment when suspicious hallucination states are detected, encouraging the model to re-examine salient visual evidence at critical reasoning stages. Extensive experiments across six multimodal reasoning benchmarks spanning nine distinct evaluation settings demonstrate that our approach delivers robust improvements in reasoning accuracy and hallucination robustness, while providing new insights into the generation dynamics underlying MLLM failures. The code is available at: https://github.com/jden4524/SelfRetrospectiveDecoding.\n\n[提交时间: 2026-11-04; 分类: cs.CV, cs.MM]",
+      "url": "https://arxiv.org/abs/2611.06415v1",
+      "award": null,
+      "source": "arxiv",
+      "paper_id": "2611.06415v1",
+      "is_domestic": false,
+      "has_tsinghua": false,
+      "has_peking": false
+    },
+    {
+      "title": "Clips2Story: Training-Free Video Storyboarding and Editing Using Multimodal Retrieval-Embedded Generation",
+      "authors": [
+        {
+          "name": "Junnuo Wang",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Weihan Xu",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Hao-Wen Dong",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        }
+      ],
+      "abstract": "Video editors often work with large collections of fragmented footage and must select and organize relevant clips into a coherent story. However, many existing video editing and summarization methods assume a temporally ordered source video and aim to preserve its original narrative and temporal structure. In this paper, we introduce Clips2Story, a training-free, LLM-based pipeline that enables users to create keyword-specified short videos from a pool of video clips. Given a pool of clips and a user-specified keyword, we first extract text-based multimodal descriptors for each clip and retrieve the clips most relevant to the keyword. We then provide the textual descriptors of these candidate clips to an LLM, which selects and arranges them into an editable storyboard with connective narrations. Finally, we assemble the selected clips and retrieve accompanying visuals for the narrations to compose the output video. To evaluate the proposed pipeline, we construct a synthetic evaluation dataset from 100 long-form videos across five genres by segmenting each video into short clips using a scene-change detection model and shuffling the resulting clips to remove their temporal order. Through objective evaluation and qualitative examples, we demonstrate that Clips2Story can effectively retrieve keyword-relevant clips and compose coherent storyboards based on user-specified keywords. Human evaluation further shows that Clips2Story outperforms a strong baseline in terms of narrative coherence, keyword alignment, and overall realism.\n\n[提交时间: 2026-11-04; 分类: cs.CV, cs.AI, cs.LG, cs.MM]",
+      "url": "https://arxiv.org/abs/2611.05992v1",
+      "award": null,
+      "source": "arxiv",
+      "paper_id": "2611.05992v1",
+      "is_domestic": false,
+      "has_tsinghua": false,
+      "has_peking": false
+    },
+    {
+      "title": "LiveFoley: Dynamic Real-Time Video-to-Audio Generation for Immersive Interactive Worlds",
+      "authors": [
+        {
+          "name": "Yusheng Dai",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Vladimir Iashin",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Kangdi Wang",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Yuxuan Jiang",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Ilpo Viertola",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Weiqiang Wang",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Qiuhong Ke",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Min Zhao",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Jianfei Cai",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        }
+      ],
+      "abstract": "Streaming video-to-audio (V2A) generation is essential for immersive interactive applications. However, real-time constraints leave existing streaming V2A methods far behind offline models: (1) visual frontends shrink their receptive fields to cut look-ahead latency, severely degrading audio-visual alignment; (2) causal autoregressive diffusion backends denoise each audio patch in isolation, impairing audio quality. To this end, we present LiveFoley, a streaming causal autoregressive diffusion architecture that addresses both bottlenecks with imperceptible latency. For the visual frontend, we introduce a Trailing Sliding Window that converts non-causal segment-level encoders into streaming modules without retraining. By simply realigning the window, it preserves precise audio-visual alignment, while a configurable hop size reduces the frontend look-ahead well below the human perceptual threshold. Building on this tunable hop size, we propose the Unified Varhop Framework to accommodate scenarios with diverse latency and computation budgets. For the audio backend, we explore widening the denoising window of the local diffusion transformer (LocDiT) head in two temporal directions. History LocDiT adds past context to improve quality at no latency cost and serves as our default. Alternatively, Future-Warmup LocDiT breaks the autoregressive deadlock with an approximate future condition, further improving generation quality at the cost of an acceptable backend look-ahead. Extensive experiments demonstrate that LiveFoley matches offline models in temporal alignment and leads streaming systems in generation quality. Project page: https://dalision.github.io/livefoley-page/\n\n[提交时间: 2026-11-04; 分类: cs.SD, cs.MM]",
+      "url": "https://arxiv.org/abs/2611.05988v1",
+      "award": null,
+      "source": "arxiv",
+      "paper_id": "2611.05988v1",
+      "is_domestic": false,
+      "has_tsinghua": false,
+      "has_peking": false
+    },
+    {
+      "title": "Chronos: Sequential Identity-Preserving Video Generation by Temporal Anchoring",
+      "authors": [
+        {
+          "name": "Mengqi Huang",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Wenchuan Wang",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Zhendong Mao",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Yijing Tu",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Zhike Liu",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Luoni Wang",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Ning Tong",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Xiaoxiao Sheng",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Tianyu Huang",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Xuecheng Qi",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Yongdong Zhang",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        }
+      ],
+      "abstract": "Identity-preserving video generation aims to synthesize high-quality and visually realistic videos from textual and visual conditions while faithfully maintaining the subject's identity across diverse motions. Prior methods have extensively introduced reference-guided control signals and identity-aware conditioning to improve facial alignment from reference images. However, improving static identity alignment alone creates a fundamental tension between identity fidelity and temporal controllability, which frequently causes identity drift or motion suppression under large pose variations and multi-segment sequential actions. To address this, we propose Chronos, a framework that unifies single-segment facial identity preservation and multi-segment sequential action generation under a common temporal formulation. Specifically, Chronos integrates Semantic Prompt Anchoring to adaptively refine the user prompt, Visual Frame Anchoring to transform conditions into visually grounded keyframe anchors for visual guidance, and Metric-Guided Candidate Routing to select the highest-quality videos from heterogeneous generators via multi-dimensional evaluation. Extensive evaluations demonstrate the superiority of our approach, which achieved first place in both Track 1 and Track 2 of the ACM MM 2026 Identity-Preserving Video Generation Challenge, demonstrating its effectiveness across both facial identity preservation and sequential action generation settings.\n\n[提交时间: 2026-11-04; 分类: cs.CV, cs.MM]",
+      "url": "https://arxiv.org/abs/2611.05893v1",
+      "award": null,
+      "source": "arxiv",
+      "paper_id": "2611.05893v1",
+      "is_domestic": false,
+      "has_tsinghua": false,
+      "has_peking": false
+    },
+    {
+      "title": "VIPBench: A Human-Aligned Benchmark for Voice Identity Perception in the Age of Voice Cloning",
+      "authors": [
+        {
+          "name": "Xudong Tang",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Matthew Groh",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        }
+      ],
+      "abstract": "Speaker-recognition benchmarks test how accurately a model recovers the speaker label of a recording, treating voice identity as a property of the person who produced it. However, these benchmarks do not evaluate how humans perceive voice identity. Whether a listener hears two voices as the same person has consequences for intellectual property rights, cybersecurity, and everyday life. We introduce the Voice Identity Perception benchmark (VIPBench), which contains 124,876 same-or-different judgments from 1,290 listeners on 9,800 recording pairs from 100 public figures. The pairs include real recordings, voice clones generated by a text-to-speech system, and morphs between two speakers' voices. We also define four tasks that evaluate the alignment between speaker-representation models and human identity perception. The first two tasks measure how well a model's similarity score predicts the proportion of listeners who respond \"same\" and the majority response. The other two measure whether a model and listeners find the same speaker pairs similar, and whether a model's relationship to listener judgments holds equally for real and synthetic recordings. We evaluate eleven publicly available speech models. Listener judgments diverge from speaker labels most often for voice clones: in 41% of responses, listeners judged a clone and a real recording of the same speaker to be different people. No model reaches the noise ceiling; the best model explains 61% of the explainable variance. Models trained with speaker labels align with listeners better than self-supervised models do, yet a model with a 12% error rate on speaker labels aligns with listeners as well as models with error rates below 2%. VIPBench enables the evaluation of speaker models against human perception on real, cloned, and morphed speech, and our results motivate training speaker models directly on listener judgments.\n\n[提交时间: 2026-11-03; 分类: cs.SD, cs.AI, cs.CY, cs.MM]",
+      "url": "https://arxiv.org/abs/2611.05638v1",
+      "award": null,
+      "source": "arxiv",
+      "paper_id": "2611.05638v1",
+      "is_domestic": false,
+      "has_tsinghua": false,
+      "has_peking": false
+    },
+    {
+      "title": "VISTA: Vision-Language Integrated Semantic Triage Architecture for Online Face Clustering in Long Videos",
+      "authors": [
+        {
+          "name": "Jiashu Liao",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Joanne Garde-Hansen",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Sanjay Sharma",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Tanaya Guha",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        }
+      ],
+      "abstract": "Clustering faces by identity in long, continuous video streams is a challenging task that serves as a building block for human-centric video analysis. The majority of existing face clustering models are offline, i.e., they assume the entire data to be available altogether. In many practical scenarios, however, the entire data is either unavailable or poses computational challenges to be processed in its entirety. A handful of online methods that exist rely on geometric visual features and simple thresholding techniques, which fail when the faces exhibit significant appearance variations in long, unconstrained videos. To this end, we present VISTA, the first vision language framework for online face clustering in long videos. VISTA leverages semantic reasoning in a controlled, uncertainty aware fashion to maintain both high cluster purity and long range identity continuity. This makes it robust to the variations in illumination, pose, and costume changes that the faces and characters exhibit in long real world videos. Extensive experiments on the VPCD benchmark dataset (with 15 full episodes from The Big Bang Theory [2007-2019], Buffy the Vampire Slayer [1997-2003], and Sherlock [2010-2017]) demonstrate that VISTA achieves a robust precision and recall balance, consistently improving over the strongest matched online unsupervised baseline (COFC) under identical detector, embeddings, and evaluation protocol. Code and supplementary material: https://github.com/SkyJiashu/VISTA.\n\n[提交时间: 2026-11-03; 分类: cs.CV, cs.MM]",
+      "url": "https://arxiv.org/abs/2611.04932v1",
+      "award": null,
+      "source": "arxiv",
+      "paper_id": "2611.04932v1",
+      "is_domestic": false,
+      "has_tsinghua": false,
+      "has_peking": false
+    },
+    {
+      "title": "DGC-Net: Cross-Modal Dynamic Routing with Global-Guided Compensation in Multimodal Sentiment Analysis",
+      "authors": [
+        {
+          "name": "Linan Zhu",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Huaijing Wu",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Xiao Han",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Yuhao Wang",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        }
+      ],
+      "abstract": "User-generated videos, including opinion vlogs and video reviews, provide a rich source of people's attitudes toward products, services, and social topics. Understanding the sentiment expressed by speakers is important for analyzing online opinions, as transcripts alone may not capture the attitude and intensity conveyed through vocal tone and facial expressions. Multimodal sentiment analysis (MSA) addresses this need by integrating textual, acoustic, and visual cues. However, these cues are often subtle, noisy, and inconsistent across modalities. Existing local affective cue modeling methods typically operate within individual modalities and overlook global contexts from other modalities. This may cause cross-modal affective cue inconsistency. Hierarchical global-local fusion methods integrate global semantics with fine-grained local affective cues. However, they commonly determine the relative contributions of the two representations implicitly, preventing the global-local contributions from adapting to the sample-dependent reliability of local cues and resulting in either insufficient use of informative local cues or excessive interference from unreliable ones. To address these issues, we propose DGC-Net, a Dynamic Gating and Global-Guided Compensation Network for MSA. DGC-Net mitigates cross-modal affective cue inconsistency through cross-modal contribution-aware dynamic expert routing. This mechanism uses auxiliary global contexts to guide local expert selection. Moreover, global-guided dynamic compensation fusion alleviates sample-dependent global-local contribution imbalance while preserving global semantic as the primary anchor and adaptively incorporating expert-refined local cues. Experiments on five multimodal benchmark datasets demonstrate the effectiveness and general applicability of DGC-Net, and ablation studies verify the contribution of each proposed component.\n\n[提交时间: 2026-11-03; 分类: cs.AI, cs.MM]",
+      "url": "https://arxiv.org/abs/2611.04841v1",
+      "award": null,
+      "source": "arxiv",
+      "paper_id": "2611.04841v1",
+      "is_domestic": false,
+      "has_tsinghua": false,
+      "has_peking": false
+    },
+    {
+      "title": "SparseGraph-I2P: Consistency-Guided Hypothesis Selection for Efficient Image-to-Point-Cloud Registration",
+      "authors": [
+        {
+          "name": "Ziyang Yu",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Xiang Li",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Qiong Chang",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Jun Miyazaki",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        }
+      ],
+      "abstract": "Coarse-to-fine image-to-point-cloud (I2P) registration risks discarding correct but ambiguous patch pairs, while retaining more candidates repeats fine matching over overlapping patches. SparseGraph-I2P aims to improve registration recall by increasing the inlier ratio at the pose solver, using sensor or monocular depth. A Coarse Hypothesis Graph combines appearance with depth-derived first- and second-order compatibility to select a fixed budget of patch pairs. Sparse Fine Matching decodes each queried pixel once and skips pixel--point comparisons covered by an ancestor patch paired with the same point-cloud region. With sensor depth, depth-aware filtering ranks correspondences by SC2 spectral support for a single EPnP solve. With monocular depth, depth or inverse depth is calibrated from correspondence geometry before filtering. SparseGraph-I2P achieves the highest registration recall and lowest latency among the compared methods on RGB-D Scenes V2 and 7-Scenes with sensor depth. With predicted depth, it retains the highest recall on RGB-D Scenes V2 at an additional calibration cost. Code will be released.\n\n[提交时间: 2026-11-03; 分类: cs.CV, cs.MM]",
+      "url": "https://arxiv.org/abs/2611.04591v1",
+      "award": null,
+      "source": "arxiv",
+      "paper_id": "2611.04591v1",
+      "is_domestic": false,
+      "has_tsinghua": false,
+      "has_peking": false
+    },
+    {
+      "title": "Generalizable AI-Generated Image Detection with Embedding-Space Explanations",
+      "authors": [
+        {
+          "name": "Nikos Giakoumoglou",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Paschalis Giakoumoglou",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Tania Stathaki",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Symeon Papadopoulos",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        }
+      ],
+      "abstract": "AI-generated images have reached unprecedented realism, while instruction-driven AI editors re-synthesize images for local changes, leaving no splice boundary to localize. Most detectors are black boxes with unverifiable verdicts and generalize poorly because adapting a backbone on the detection distribution memorizes generator-specific fingerprints that quickly become obsolete. Specialist detectors built on pure-vision representations, particularly DINOv3, generalize well across generators, but explainable methods forgo this advantage: jointly training one multimodal model for classification and language generation subjects its visual representation to the language objective. We therefore require that explanation training cannot alter the verdict. We introduce FOX, which first builds and locks a specialist DINOv3 detector, then uses its representation to guide a lightweight VLM toward forensic explanation. A joint-embedding predictor maps locked visual evidence into a frozen text encoder's semantic space, producing guidance that the VLM verbalizes on demand. FOX achieves 97.4 mean AUC across 14 unseen generators, 69.8 BERTScore on XPlainVerse, and 56.1 on LOKI.\n\n[提交时间: 2026-11-03; 分类: cs.CV, cs.AI, cs.MM]",
+      "url": "https://arxiv.org/abs/2611.04111v1",
+      "award": null,
+      "source": "arxiv",
+      "paper_id": "2611.04111v1",
+      "is_domestic": false,
+      "has_tsinghua": false,
+      "has_peking": false
+    },
+    {
+      "title": "Lab2Sim: Turning Real-World Experiment Videos into Interactive Virtual Experiments",
+      "authors": [
+        {
+          "name": "Xusen Hei",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Jiali Chen",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Jinyu Yang",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Yi Cai",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        }
+      ],
+      "abstract": "Science experiment videos demonstrate how experiments are performed, but offer no direct interaction for learners. Turning them into virtual experiments requires not only reproducing the observed apparatus and state changes, but also enforcing the preconditions governing each operation. We introduce Lab2Sim, a benchmark of 218 science experiment videos with evidence-grounded specifications and 11,881 rubric items. To address this task, we propose EduVideo2Code, which extracts experimental procedures hierarchically, encodes them as explicit state machines to guide code generation, and refines the resulting pages through execution-based verification. Experiments show that existing multimodal models readily generate runnable pages but struggle to faithfully reconstruct experimental apparatus. EduVideo2Code consistently improves all four evaluation dimensions across two backbone models, with apparatus fidelity gains of 24.15 points.\n\n[提交时间: 2026-11-02; 分类: cs.MM]",
+      "url": "https://arxiv.org/abs/2611.02928v1",
+      "award": null,
+      "source": "arxiv",
+      "paper_id": "2611.02928v1",
+      "is_domestic": false,
+      "has_tsinghua": false,
+      "has_peking": false
+    },
+    {
+      "title": "VioTech: Frame-Level Violin Playing Technique Detection with Multi-Scale Mixture-of-Experts",
+      "authors": [
+        {
+          "name": "Ting-Kang Wang",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Vincent K. M. Cheung",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Nan-Tien Lai",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Li Su",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        }
+      ],
+      "abstract": "Playing technique is crucial for expressive violin performance, yet few violin technique detection models exist. Current systems mainly rely on note-level pipelines that first estimate note boundaries and then classify techniques. This is especially problematic for bowed string instruments such as the violin, where soft onsets and continuous bow-string interaction render note segmentation unreliable. Here, we propose VioTech, a frame-level violin technique detection framework that predicts techniques directly at 10 ms resolution without explicit note segmentation. To handle the large temporal-scale variation among techniques, VioTech combines a frozen MERT encoder with a multi-scale Mixture-of-Experts (MoE) architecture and task-specific routing for tonal, articulation, and legato-related predictions. We also introduce VioTech120, the first manually annotated dataset of violin playing techniques constructed from real solo performance recordings, as well as an accompanying note-labeling user interface. Results demonstrate that VioTech achieved consistent improvements over prior methods and significantly enhanced cross-dataset generalization, establishing a new state-of-the-art in violin technique-aware transcription.\n\n[提交时间: 2026-11-02; 分类: cs.SD, cs.AI, cs.LG, cs.MM, eess.AS]",
+      "url": "https://arxiv.org/abs/2611.02680v1",
+      "award": null,
+      "source": "arxiv",
+      "paper_id": "2611.02680v1",
+      "is_domestic": false,
+      "has_tsinghua": false,
+      "has_peking": false
+    },
+    {
+      "title": "Camera-Free Object Discovery and Interaction with GazeTags",
+      "authors": [
+        {
+          "name": "Vimal Mollyn",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Chris Harrison",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        }
+      ],
+      "abstract": "We present GazeTags, a camera- and computer-vision-free approach for worn head-gaze object awareness. Our small electronic tags cost roughly \\$2 each and can operate for more than a year on a coin cell battery. They work in concert with a user-worn device (smartglasses, hearables, etc.) that periodically emits a focused infrared signal aligned with the user's head direction. Only GazeTags within that narrow head-oriented beam wake and respond, providing their identity and optional payloads such as object state or live sensor readings. By avoiding cameras and computer vision pipelines, our approach is very energy efficient, able to operate continuously even in battery-constrained wearables, and sidesteps non-trivial privacy issues. We describe our hardware design, characterize our system performance and operating tradeoffs, and demonstrate how GazeTags can enable practical gaze-aware environments.\n\n[提交时间: 2026-11-02; 分类: cs.HC, cs.CV, cs.GR, cs.MM]",
+      "url": "https://arxiv.org/abs/2611.02599v1",
+      "award": null,
+      "source": "arxiv",
+      "paper_id": "2611.02599v1",
+      "is_domestic": false,
+      "has_tsinghua": false,
+      "has_peking": false
+    },
+    {
+      "title": "SHield: Watermarking 4D Gaussian Splatting via Spherical Harmonic Coefficient Perturbation",
+      "authors": [
+        {
+          "name": "Kunal Bhosikar",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Prajas Wadekar",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Venkata Sai Pranav Bachina",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Ankit Gangwal",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Charu Sharma",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Nicole Meng",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Yingjie Lao",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        }
+      ],
+      "abstract": "4D Gaussian Splatting (4DGS) models are computationally expensive to train but distributed as easily copied parameter files. Existing watermarks protect these assets by fine-tuning the scene against a neural decoder to extract bit strings from rendered video, a heavy process vulnerable to the temporal dynamics of dynamic scenes. However, if the threat model targets the redistributed file itself, verification can be vastly simplified. Because the canonical Spherical-Harmonic (SH) coefficients of 4DGS are time- and view-invariant, parameter-space perturbations can be recovered via deterministic arithmetic. We propose **SHield**, the first non-blind, decoder-free watermarking approach that natively embeds full-resolution RGB images into 4DGS files. SHield tiles a zero-mean payload across the SH coefficients of a key-selected Gaussian subset, applying a brief anchored optimization to preserve visual fidelity. To verify ownership, it geometrically re-associates the key using canonical Gaussian centres to survive file tampering and recovers the payload in closed form. Across 30 scenes (D-NeRF, HyperNeRF, DyNeRF), SHield guarantees near-perfect payload recovery (Pearson $r \\geq 0.991$) on all 150 tested models with a mean rendering penalty of $\\leq 0.13$~dB. Held-out evaluation yields perfect detection on 400 true trials and zero false positives across $1{,}600$ wrong-subset null trials. We also strictly bound the method's robustness: SHield survives INT8 quantization and $30\\%$ opacity pruning for the image payload, and on aggressive SH-degree-1 truncation bit payloads are still decodable.\n\n[提交时间: 2026-10-31; 分类: cs.CV, cs.CR, cs.GR, cs.MM]",
+      "url": "https://arxiv.org/abs/2611.01162v1",
+      "award": null,
+      "source": "arxiv",
+      "paper_id": "2611.01162v1",
+      "is_domestic": false,
+      "has_tsinghua": false,
+      "has_peking": false
+    },
+    {
+      "title": "VC-1K: A Diverse Video Test Set for Real-Time Communication",
+      "authors": [
+        {
+          "name": "Yu-Chen Sun",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Jie Dong",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Sergey Sablin",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Hassene Tmar",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        },
+        {
+          "name": "Sriram Srinivasan",
+          "affiliations": [],
+          "tags": [],
+          "chinese_name": null
+        }
+      ],
+      "abstract": "We introduce Video Conferencing 1000 (VC-1K), an open-source test set comprising approximately 1,000 video sequences specifically designed for evaluating video processing and encoding pipelines in real-time communication (RTC) scenarios. Unlike existing test sets that primarily rely on studio-produced or screen content, VC-1K consists of user-generated video call content captured on consumer mobile devices under a wide variety of conditions. The dataset predominantly features talking-head sequences with distinct faces, but also includes a small subset of outward-facing, rear-camera videos without faces to reflect additional common RTC use cases. It spans a wide range of real-world variables including device type, lighting conditions, motion levels, indoor/outdoor environments, and demographic diversity. All video sequences are accompanied by synchronous audio to facilitate multimodal research. We detail the dataset's design methodology and statistical distribution, and demonstrate its utility through a comparative encoder evaluation of OpenH264, SVT-AV1, and libaom under constant bitrate (CBR) encoding at resolutions typical of RTC deployments. Furthermore, two super-resolution approaches, RealESRGAN and GFPGAN, are evaluated on VC-1K, highlighting the dataset as a useful benchmark for pre- and post-processing research. VC-1K is intended to serve as a publicly available dataset for the video RTC research community.\n\n[提交时间: 2026-10-30; 分类: eess.IV, cs.CV, cs.MM]",
+      "url": "https://arxiv.org/abs/2611.00192v1",
+      "award": null,
+      "source": "arxiv",
+      "paper_id": "2611.00192v1",
+      "is_domestic": false,
+      "has_tsinghua": false,
+      "has_peking": false
+    },
+    {
       "title": "Prior-Guided Single-Exposure HDR Novel View Synthesis via Base-Gain Representation",
       "authors": [
         {
@@ -1344,908 +2209,7 @@
       "is_domestic": false,
       "has_tsinghua": false,
       "has_peking": false
-    },
-    {
-      "title": "Guess and Send: World-Model-Guided Semantic Packet Transmission for Robust Video Perception",
-      "authors": [
-        {
-          "name": "Yan Gong",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Zheng Chu",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Wei Koong Chai",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Hari Mohan Pandey",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Jiankang Zhang",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Jingrui Hou",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Miao Zhang",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Yuanjian Li",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Pei Xiao",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        }
-      ],
-      "abstract": "Reliable video perception over bandwidth-constrained wireless links requires transmitting information that the receiver cannot already recover from its evolving scene representation. This paper introduces Guess and Send, a world-model-guided semantic packet transmission framework that prioritizes information according to its contribution to the receiver's perception. A shared feature-space world model predicts the receiver's scene state through affine motion compensation and learned residual displacement, while sender-side verification identifies reusable predictions. An acknowledgment-synchronized receiver twin estimates task-impact scores through two counterfactual evaluations, guiding packet selection and unequal error protection over LDPC-coded wireless channels. A compact 3-bit feature representation increases spatial coverage under stringent bandwidth constraints, while predictive fallback sustains perception during packet outages. Experiments on KITTI-MOTS (KITTI) and VisDrone2019-MOT (VisDrone) under Rayleigh fading and AWGN demonstrate substantial gains in low-SNR conditions. On KITTI at a 4.13% reference bandwidth budget, Guess and Send achieves 47.5% J&F at 0 dB Rayleigh SNR, outperforming H.264 by 11.3 percentage points. Controlled ablations show that world-model prediction contributes up to 8.7 points under Rayleigh fading. Object-detection experiments further demonstrate the transferability of receiver-relative predictive transmission across visual perception tasks. These results establish world-model-guided, receiver-state-aware transmission as an effective approach to robust video perception under severe communication constraints.\n\n[提交时间: 2026-10-21; 分类: cs.MM]",
-      "url": "https://arxiv.org/abs/2610.29587v2",
-      "award": null,
-      "source": "arxiv",
-      "paper_id": "2610.29587v2",
-      "is_domestic": false,
-      "has_tsinghua": false,
-      "has_peking": false
-    },
-    {
-      "title": "OACap: Caption-Guided Active Observation for Detailed Video Captioning",
-      "authors": [
-        {
-          "name": "Hao Shi",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Hong Yan",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Xiaoyang Zhang",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Chao Huang",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Qing Cui",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Jun Zhou",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        }
-      ],
-      "abstract": "Unlike question answering, where a query specifies a perceptual target, open-ended detailed captioning must determine what evidence to acquire and how to integrate it into a coherent global description. We propose Observation-Adaptive Video Captioner (OACap), a caption-centered agent that turns unsupported or missing information into targeted observation requests, uses spatiotemporal tools to acquire evidence, and iteratively verifies and revises the caption. OACap captions consistently improve performance across general video-understanding benchmarks using a fixed text-only reader. To better diagnose the information they preserve, we introduce Factual-Semantic Captioning Bench (FSCap-Bench). Its Core-Support Factuality Score (CSFS) combines claim precision with importance-aware fact coverage and responds as expected to four controlled perturbation types on 93.0-98.3% of valid caption pairs. Its Cross-Modal Semantic Round-Trip Score (CSRS) measures semantic preservation through a video-caption-video-caption round trip by matching atomic facts from source and recovered captions. Together, they connect downstream textual-memory utility with factual and semantic preservation.\n\n[提交时间: 2026-10-21; 分类: cs.CV, cs.CL, cs.MA, cs.MM]",
-      "url": "https://arxiv.org/abs/2610.29327v3",
-      "award": null,
-      "source": "arxiv",
-      "paper_id": "2610.29327v3",
-      "is_domestic": false,
-      "has_tsinghua": false,
-      "has_peking": false
-    },
-    {
-      "title": "Multi-Scale Latent Temporal Compression Attention and Video-Text Cross Attention Fusion for Video Action Detection",
-      "authors": [
-        {
-          "name": "Yicheng Qiu",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Keiji Yanai",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        }
-      ],
-      "abstract": "In video action detection, modeling the temporal dependencies in continuous video streams is crucial. Previous methods based on deep neural networks can perform frame-level video recognition tasks. However, these methods struggle to model dynamic temporal patterns, facing challenges such as redundant frame information, difficulty balancing global and local features, and insufficient fusion of visual and textual features. To address these issues, we propose a video temporal attention module based on the Multi-Scale Latent Temporal Compression Attention, which aggregates continuous temporal sequences into feature representations across diverse temporal scales while efficiently reducing redundancy. We also introduce a Video-Text Cross Attention Fusion module that leverages cross-attention at both latent and standard feature levels, achieving fine-grained fusion between video and textual features to enhance semantic alignment and feature interaction. Experimental results across multiple video recognition benchmarks demonstrate that our proposed methods achieve superior performance compared to existing methods, validating the effectiveness and generalization capability.\n\n[提交时间: 2026-10-21; 分类: cs.CV, cs.MM]",
-      "url": "https://arxiv.org/abs/2610.29176v2",
-      "award": null,
-      "source": "arxiv",
-      "paper_id": "2610.29176v2",
-      "is_domestic": false,
-      "has_tsinghua": false,
-      "has_peking": false
-    },
-    {
-      "title": "Progressive Learning from Content to Relevance to Personalization for CTR Prediction",
-      "authors": [
-        {
-          "name": "Zhiguang Yang",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Yulin Yang",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Fuyu Lv",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Dan Ou",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        }
-      ],
-      "abstract": "Multimodal click-through rate (CTR) prediction is central to search systems, where ranking depends on item content, query relevance, and user preference. Existing approaches incorporate content through dense embeddings or coarse discrete IDs, yet effectively integrating fine-grained heterogeneous content with ID-based predictors remains challenging. We propose FineSID, a progressive learning framework that unifies content tokenization, query--item semantic pretraining, and personalized post-training via a shared fine-grained discrete representation. Each stage optimizes an explicit objective while preserving token-level access to content. First, a pretrained multi-scale visual tokenizer and text tokenizers convert heterogeneous content into fine-grained Semantic IDs (SIDs), explicitly aligning them with the ID features. Second, full-parameter semantic pretraining under query--item relevance supervision establishes a robust matching prior, jointly optimizing the interactions of multimodal SIDs and conventional fields within a shared predictor. Third, this initialized predictor is directly fine-tuned with user click supervision to capture implicit personalized preferences. Extensive offline and online evaluations demonstrate substantial gains in both standard CTR prediction and core business metrics. Furthermore, FineSID improves within-product creative discrimination, demonstrating its semantic generalization beyond conventional ID memorization.\n\n[提交时间: 2026-10-21; 分类: cs.IR, cs.MM]",
-      "url": "https://arxiv.org/abs/2610.29138v1",
-      "award": null,
-      "source": "arxiv",
-      "paper_id": "2610.29138v1",
-      "is_domestic": false,
-      "has_tsinghua": false,
-      "has_peking": false
-    },
-    {
-      "title": "Resonance and Depth: Composing Timbral Identity and Spatial Form in an Artist-in-the-Loop Co-Creative Multi-Agent Percussive Performance",
-      "authors": [
-        {
-          "name": "Keon Ju Maverick Lee",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        }
-      ],
-      "abstract": "This research-creation artistic report presents Resonance and Depth, a 9-minute immersive electroacoustic/acousmatic performance that treats timbre and space as primary compositional materials. Built from live electronic percussion and a personal corpus recorded, curated, and composed by the author, the work investigates how timbral identity and musical form can emerge through real-time recombination, spatialisation, and performer-system interaction rather than conventional harmonic development. The performance is realised as an artist-in-the-loop co-creative multi-agent system integrating MACAT, MACataRT, a MIDI-based musical agent, a spatialisation layer, and a conductor agent. These components recombine and transform the performer's material through concatenative synthesis, audio mosaicing, symbolic mediation, physically inspired synthesis, and object-based spatialisation. The work approaches spatialisation as an active compositional process in which position, trajectory, depth, diffusion, width, and apparent size participate in musical phrasing and form. Through this practice-based framework, Resonance and Depth examines how performer identity can be retained, transformed, and redistributed across human, algorithmic, timbral, and spatial processes within an immersive co-creative performance ecology.\n\n[提交时间: 2026-10-21; 分类: cs.SD, cs.MA, cs.MM]",
-      "url": "https://arxiv.org/abs/2610.29026v1",
-      "award": null,
-      "source": "arxiv",
-      "paper_id": "2610.29026v1",
-      "is_domestic": false,
-      "has_tsinghua": false,
-      "has_peking": false
-    },
-    {
-      "title": "Timing and Reliability Limits of Position-Assisted UWB Multicast Audio",
-      "authors": [
-        {
-          "name": "Fengyun Zhang",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        }
-      ],
-      "abstract": "One-to-many ultra-wideband (UWB) transport can disseminate shared audio blocks without replicating a downlink stream for every receiver. Yet common reception does not ensure aligned electrical playback, coincident acoustic arrival, or delivery to an entire receiver group. This paper develops a unified feasibility analysis of position-assisted UWB multicast audio that separates clock and actuation error, age-dependent acoustic propagation compensation, correlated block erasures, and reserved communication resources. We derive a conditional bound on one-listener arrival spread, a stationary expression for all-receiver block delivery under common and receiver-local losses, and complementary bounds for reliability-constrained admission. Reproducible Monte Carlo experiments examine 4,590 policy--run records across clock, localization, channel, and slot configurations. For eight receivers, affine clock correction produces a mean run-level 95th-percentile electronic span of $21.19\\us$, while position assistance reduces the corresponding one-listener acoustic arrival span from $21.95\\ms$ to $419.43\\us$. Under the stated $30\\us$ timing criterion, 98.86\\% of compensated events still exceed the threshold. For 64 receivers, three block copies attain an all-receiver delivery probability of approximately 0.97478 under the modeled correlated channel. The analysis exposes the distinct failure mechanisms of position age, shared fades, retransmission limits, and schedule saturation, and establishes joint criteria for interpreting synchronous multicast audio performance.\n\n[提交时间: 2026-10-20; 分类: eess.AS, cs.IT, cs.MM]",
-      "url": "https://arxiv.org/abs/2610.28245v1",
-      "award": null,
-      "source": "arxiv",
-      "paper_id": "2610.28245v1",
-      "is_domestic": false,
-      "has_tsinghua": false,
-      "has_peking": false
-    },
-    {
-      "title": "Media Intelligence Platform: Multimodal Detection of Synthetic and Manipulated Content",
-      "authors": [
-        {
-          "name": "David Fischinger",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Marcel Hasenbalg",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Silvia Poletti",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Davide Antonutti",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Mina Schütz",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Lam Pham",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Justin Ilyes",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Péter Rjabcsenkó",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Simon Freitter",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Martin Boyer",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        }
-      ],
-      "abstract": "The rapid progress of generative artificial intelligence has led to a significant increase in manipulated multimedia content, including synthetic faces, forged videos, AI-generated images, fake audio, and locally edited images. Existing detection approaches are typically designed for a single manipulation type, limiting their applicability in real-world scenarios involving heterogeneous media sources. In this work, we present the Media Intelligence Platform (MIP), a unified web-based framework for multimodal media forensics integrating specialized modules for fake video detection, face morphing detection, AI-generated image detection, audio deepfake detection, localized image manipulation detection, and text analysis. Its modular architecture enables flexible integration of heterogeneous models and supports future extensions for emerging manipulation techniques. Experimental results on representative benchmark datasets demonstrate reliable detection performance across multiple media modalities while providing a practical and user-friendly interface for forensic investigations. The platform highlights the potential of unified multimodal systems for comprehensive deepfake detection in real-world environments, and is accompanied by a public demonstrator released with this workshop submission to support reproducibility and community evaluation.\n\n[提交时间: 2026-10-20; 分类: cs.CV, cs.MM]",
-      "url": "https://arxiv.org/abs/2610.27974v1",
-      "award": null,
-      "source": "arxiv",
-      "paper_id": "2610.27974v1",
-      "is_domestic": false,
-      "has_tsinghua": false,
-      "has_peking": false
-    },
-    {
-      "title": "Revealing Inter-Channel Modality Discriminability: Channel Selective Interaction Fusion Network for Optical-SAR Object Detection",
-      "authors": [
-        {
-          "name": "Haojie Li",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Yuanfei Huang",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Lingfei Song",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Jia Li",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Lizhi Wang",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        }
-      ],
-      "abstract": "Synthetic aperture radar (SAR) and optical imagery provide complementary structural and appearance information for remote sensing object detection. However, substantial cross-modal discrepancies and indiscriminate channel interaction inevitably introduce redundant or conflicting features. Since different feature channels encode heterogeneous semantic information and contribute unequally to cross-modal fusion, selectively highlighting task-relevant channels while suppressing redundant ones is essential. To address this issue, we propose the Channel Selective Interaction Fusion Network (CSIF-Net), which performs selective channel-level cross-modal interaction. CSIF-Net first employs a frequency decomposition module to construct frequency-aware SAR inputs, facilitating the separation of structural information from noise-related responses. It then models cross-modal channel relationships through a cross-attention channel selection module and dynamically partitions the features into shared and modality-specific components. Finally, a dual-branch fusion module performs cross-modal interaction and channel realignment for shared features while independently enhancing SAR-specific features, thereby exploiting complementary information and suppressing modality interference. Extensive experiments on the OGSOD 1.0 and M4-SAR datasets demonstrate that CSIF-Net achieves state-of-the-art performance in both horizontal and oriented object detection, surpassing the existing methods by 4.01% and 3.18% gains, respectively.\n\n[提交时间: 2026-10-20; 分类: cs.CV, cs.MM]",
-      "url": "https://arxiv.org/abs/2610.27757v1",
-      "award": null,
-      "source": "arxiv",
-      "paper_id": "2610.27757v1",
-      "is_domestic": false,
-      "has_tsinghua": false,
-      "has_peking": false
-    },
-    {
-      "title": "Deep Search in Real-World Web Environments",
-      "authors": [
-        {
-          "name": "Xiaomin Yu",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Hongliang Chen",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Zhe Huang",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Shilin Yan",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Shao-Rong Su",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Xuqiao Ma",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Feiyang Wang",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Jiayu Chen",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Jiwei Fang",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Yu Yan",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Yini Huang",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Chen Chen",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Ruoxi Cheng",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Yuzhi He",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Yuhui Zhang",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Xiaoxing Hu",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Chen Liu",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Jianbo Lin",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Yijiang Li",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Xiaobin Hu",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Menglong Li",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Zhuoran Lu",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Weishi Wang",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Zhongqi Yue",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Chengwei Qin",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        }
-      ],
-      "abstract": "Despite substantial progress in Deep Search agents, their ability to conduct end-to-end research in real-world open Web environments remains insufficiently evaluated. Unlike static retrieval settings, information on the real-world Web is distributed across diverse sources, modalities, and heterogeneous formats, often involving complex interaction mechanisms that require agents to autonomously search for, access, and integrate relevant evidence during execution. To address this gap, we introduce the OpenDS task, designed to evaluate agents' ability to perform multi-step deep search in the live, open Web. This task requires agents to autonomously explore the real Web, discover and connect relevant evidence from multiple independent sources through Web search, browser interaction, and evidence processing, and ultimately determine a unique factual answer. Building on this task formulation, we construct OpenDS-World, a benchmark comprising 200 challenging tasks spanning diverse information modalities, heterogeneous file formats, and interactive access requirements, with independent human verification to ensure evidence validity and answer uniqueness. We evaluate 12 frontier models under a unified tool environment and execution protocol. The best-performing model achieves 39.0% accuracy, while human evaluation across 1,000 independent attempts yields 21.1% accuracy. Further analyses of tool usage, search cost, termination behavior, and failure recovery reveal substantial differences in research strategies across models, as well as persistent challenges in tool coordination and long-horizon search management. OpenDS-World provides a unified evaluation platform for systematically assessing and advancing agents' autonomous deep search capabilities in real-world open Web environments.\n\n[提交时间: 2026-10-19; 分类: cs.IR, cs.MM, cs.SE]",
-      "url": "https://arxiv.org/abs/2610.30181v1",
-      "award": null,
-      "source": "arxiv",
-      "paper_id": "2610.30181v1",
-      "is_domestic": false,
-      "has_tsinghua": false,
-      "has_peking": false
-    },
-    {
-      "title": "Omni-Woodpecker: Hallucination Correction via Evidence-Prior Rebalancing for Omni LLMs",
-      "authors": [
-        {
-          "name": "Zijian Liu",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Chaoyou Fu",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Yan Yang",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Caifeng Shan",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Ran He",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        }
-      ],
-      "abstract": "Recent Omni LLMs (OLLMs) have demonstrated remarkable capabilities in joint audio-visual reasoning, yet cross-modal hallucinations remain a major challenge. Existing mitigation methods mainly operate at the output level, overlooking the entanglement of grounding evidence and learned priors within fused representations. To address this issue, we propose Omni-Woodpecker (OWP), a training-free framework that shifts hallucination mitigation from output-level manipulation to conflict-conditioned representation rebalancing. Specifically, OWP first identifies cross-modal conflicts from complementary modality-specific views. It then employs orthogonal decomposition to separate grounding evidence from competing priors within the hidden states. Finally, OWP adaptively rebalances fused representations by suppressing misleading priors and restoring ignored evidence before decoding. Extensive experiments demonstrate the effectiveness and strong cross-architecture generalization of OWP. Using Qwen2.5-Omni-7B as the backbone, OWP improves performance by 12.9 and 8.6 points on CMM and AVHBench, respectively, while consistently achieving gains of 0.67-2.25 points across four general OLLM reasoning benchmarks. Furthermore, OWP generalizes effectively to VideoLLaMA2-AV, improving performance by 4.6 and 3.9 points on the same benchmarks. Code is publicly available at https://github.com/ZiiJianLiu/Omni-Woodpecker\n\n[提交时间: 2026-10-19; 分类: cs.AI, cs.CL, cs.CV, cs.MM]",
-      "url": "https://arxiv.org/abs/2610.27103v1",
-      "award": null,
-      "source": "arxiv",
-      "paper_id": "2610.27103v1",
-      "is_domestic": false,
-      "has_tsinghua": false,
-      "has_peking": false
-    },
-    {
-      "title": "OpenVLHarness: Real World Visual Agentic Tool-Use with Multimodal Memory",
-      "authors": [
-        {
-          "name": "Yu Zhou",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Cheng-Fu Yang",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Rui Sun",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Di Wu",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Sibo Peng",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Mingyang Zhang",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Zhen Yang",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Ruiyi Zhang",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Nanyun Peng",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Zhe Gan",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Kai-Wei Chang",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        }
-      ],
-      "abstract": "Multimodal large language models (MLLMs) have made rapid progress on visual reasoning, yet many tasks require evidence that is difficult to obtain through internal reasoning alone: our controlled study on 22 benchmarks shows that simply increasing the inference budget of the base model yields only modest gains. Such tasks demand grounded perception, external knowledge, and numerical measurements obtained through heterogeneous tools, whose outputs must be made interpretable to the model and retained across reasoning steps. We introduce OpenVLHarness, a multimodal reasoning harness organized around a capability layer and persistent multimodal memory. The capability layer combines task-level tool interfaces with evidence rendering, providing consistent access to heterogeneous backends and converting their outputs into model-readable observations. Persistent multimodal memory retains the corresponding images, structured data, and web references as addressable artifacts throughout each query. A coding interface executes generated programs over stored data, enabling computations that combine results from multiple tools. Together, these mechanisms support an iterative process of acquiring, inspecting, and composing multimodal evidence. Evaluated on 22 benchmarks with eight open and proprietary backbones, OpenVLHarness improves average scores by 9.7-12.6 points over matched no-tool baselines, including +11.2 with Qwen3-VL-8B, +9.7 with Kimi K3, and +9.9 with GPT-6 Astra. With GPT-6 Luna at medium reasoning effort, OpenVLHarness outperforms the base model, Codex, and Visual Sketchpad at maximum effort by 7.7-8.5 points while incurring at most 37% of their model-token cost.\n\n[提交时间: 2026-10-19; 分类: cs.CL, cs.AI, cs.CV, cs.LG, cs.MM]",
-      "url": "https://arxiv.org/abs/2610.26860v1",
-      "award": null,
-      "source": "arxiv",
-      "paper_id": "2610.26860v1",
-      "is_domestic": false,
-      "has_tsinghua": false,
-      "has_peking": false
-    },
-    {
-      "title": "Cassette-Editor: A Video Editing Agent That Edits the Way You Do",
-      "authors": [
-        {
-          "name": "Zhixin Zeng",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Jiahao Zhong",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        }
-      ],
-      "abstract": "Language agents increasingly work by calling tools on a persistent artifact, such as a code repository, and the result of each call shapes their next step. Video editing is a demanding case of this pattern: what a frame shows depends on how every clip is trimmed, retimed, cropped, and nested, so knowledge about the footage holds only for particular uses of it, and an invalid edit can leave the timeline structurally broken. Existing video editing agents keep their edits valid with critic agents, reviewers, or restricted output formats. We present Cassette-Editor, a video editing agent with a deliberately simple interface: one tool reads the project and one tool writes to it. Every write passes through the same executor, rules, and commit service as the user's manual edits, and either commits atomically or is rejected with located diagnostics and repair options, while the model keeps the creative choices and decides how to recover. Reads relate stored analysis of the footage to each use of it on the timeline. In a controlled experiment, a real model is shown 277 of its own committed edits after damaging them. It corrected nearly every call with full or minimal feedback, but locating each problem cut the input tokens a correction needed to less than half, and its corrections dropped other values the model had written in one case rather than seven.\n\n[提交时间: 2026-10-19; 分类: cs.MM, cs.AI]",
-      "url": "https://arxiv.org/abs/2610.37690v1",
-      "award": null,
-      "source": "arxiv",
-      "paper_id": "2610.37690v1",
-      "is_domestic": false,
-      "has_tsinghua": false,
-      "has_peking": false
-    },
-    {
-      "title": "Temporal Dynamics and Security Assessment of SRT Protocol: A 96-Day Longitudinal Analysis of Production Streaming Infrastructure",
-      "authors": [
-        {
-          "name": "Ahmed F. K. Koysha",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Ferdi Sönmez",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        }
-      ],
-      "abstract": "This study presents a 96-day longitudinal analysis of Secure Reliable Transport (SRT) protocol behavior in a production streaming environment between Iraq and Turkey, examining 262,672 transport metric samples and 5,033,104 system resource measurements collected between October 2025 and January 2026. The research addresses temporal patterns, system-resource relationships, attack vulnerability, and anomaly detection. Results reveal significant temporal variation: Negative Acknowledgment exhibits 7.6-fold hourly variation and 11.5-fold daily variation (p < 0.001), though with small effect sizes (eta^2 < 0.04), indicating that temporal period explains less than 4 percent of total variance. Central Processing Unit (CPU) utilization emerges as the strongest system-level correlate of transport variation (r = 0.617 with NAK rate). Controlled User Datagram Protocol (UDP) flood experiments at 500 packets per second cause CPU increases of 176 to 806 percent, while SRT transport metrics change by only plus or minus 13 percent demonstrating protocol resilience through the Automatic Repeat Request mechanism. An unexpected anomaly reaching 97.7 percent CPU enabled signature-based differentiation between attack types. A Z-score anomaly detection method outperforms fixed thresholds, detecting all 7 security events. This study contributes the longest temporal characterization of SRT metrics reported to date, the first system-SRT correlation analysis, and the first controlled security assessment of SRT infrastructure. These findings provide actionable guidance for capacity planning, security hardening, and multi-metric monitoring of production SRT deployments.\n\n[提交时间: 2026-10-19; 分类: cs.CR, cs.MM]",
-      "url": "https://arxiv.org/abs/2610.26402v1",
-      "award": null,
-      "source": "arxiv",
-      "paper_id": "2610.26402v1",
-      "is_domestic": false,
-      "has_tsinghua": false,
-      "has_peking": false
-    },
-    {
-      "title": "Applicability and Generalization of Audio Fingerprinting Methods to Speech",
-      "authors": [
-        {
-          "name": "Kemal Altwlkany",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Elmedin Selmanovic",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Sead Delalić",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Emanuel Lacic",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        }
-      ],
-      "abstract": "Audio fingerprinting methods identify audio based on its content, even when the content has been possibly corrupted. Despite their applicability and usage in the speech domain, research and advancements in audio fingerprinting traditionally focus on music and are almost exclusively evaluated on music. We provide insights into speech-oriented audio fingerprinting by benchmarking the best performing audio fingerprinting models on speech data while taking into consideration the effects of noise, reverberation, temporal changes, pitch modifications, and lossy compression. Our findings indicate that audio fingerprinting methods based on self-supervised learning outperform classical approaches on speech data, while the performance of these models on speech is inferior compared to the performance that they achieve on music. Results also include an analysis of false positives, showing that fingerprinting methods are more likely to match with an audio of the same speaker rather than an audio of the same text, when mismatches occur.\n\n[提交时间: 2026-10-19; 分类: cs.SD, cs.MM, eess.AS]",
-      "url": "https://arxiv.org/abs/2610.26112v1",
-      "award": null,
-      "source": "arxiv",
-      "paper_id": "2610.26112v1",
-      "is_domestic": false,
-      "has_tsinghua": false,
-      "has_peking": false
-    },
-    {
-      "title": "Multi-View Structural Representations for Physically-Consistent TeX Generation",
-      "authors": [
-        {
-          "name": "Daoheng Li",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Jianjun Qian*",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Mengkai Yan",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Jian Yang",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        }
-      ],
-      "abstract": "Infrared and visible images provide complementary cues for low-light image generation, and physics-based methods can better exploit this complementarity. However, existing physics-based methods still rely heavily on paired data. To address these limitations, we propose Multi-View Routing Mixture-of-Experts (MVR-MoE), a framework for physically consistent TeX generation that learns multi-view structural representations. MVR-MoE mines intrinsic structural cues from infrared and visible images to organize them into multi-view representations, while the proposed multi-view hyper connections expand the feature space and preserve both shared evidence and modality-specific details. A hierarchical routing mechanism further regulates feature utilization at both the structural-view level and the expert level, enabling adaptive exploitation of heterogeneous cues. The predicted temperature, emissivity, and texture maps are constrained by the Stefan-Boltzmann law to ensure physically consistent. Extensive experiments on challenging datasets demonstrate that MVR-MoE achieves superior robustness and discriminability while remaining lightweight.\n\n[提交时间: 2026-10-19; 分类: cs.CV, cs.MM]",
-      "url": "https://arxiv.org/abs/2610.25695v1",
-      "award": null,
-      "source": "arxiv",
-      "paper_id": "2610.25695v1",
-      "is_domestic": false,
-      "has_tsinghua": false,
-      "has_peking": false
-    },
-    {
-      "title": "MixiSpeech: Progressive State Distillation for One-Step Vietnamese TTS",
-      "authors": [
-        {
-          "name": "Tran Quoc Bao Le",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Binh Mai",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Hung Dinh",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Lam Nguyen",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Cong Tran",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        }
-      ],
-      "abstract": "Conditional-flow text-to-speech (TTS) models can achieve high synthesis quality with relatively few sampling steps, but collapsing the remaining trajectory to a single update can still cause substantial quality degradation. We propose MixiSpeech, a progressive state distillation framework that converts a multi-step conditional-flow acoustic model into a one-step generator while preserving its architecture and speaker conditioning. Rather than training the one-step model directly, MixiSpeech progressively reduces the global sampling budget through a 10-4-2-1 curriculum, with each student trained to match local teacher-integration endpoints using a masked state-matching objective. We instantiate the framework on a 710-speaker Vietnamese Matcha-TTS model trained from scratch on PhoAudiobook. On 100 shared test text-speaker pairs, direct one-step inference substantially degrades synthesis quality, obtaining 1.6846 UTMOS22-Strong and 6.21% WER compared with 2.2923 and 4.65% for the 10-step teacher. In contrast, the distilled one-step model achieves 2.2678 UTMOS22-Strong, 4.63% WER, and 2.83% CER, recovering most of the quality lost at the one-step operating point while requiring only a single acoustic vector-field evaluation. End-to-end inference time decreases from 0.0662 s for the 10-step teacher to 0.0312 s for MixiSpeech, corresponding to a 2.12 measured speedup. These results show that progressive state distillation can make one-step conditional-flow TTS practical without relying on a large multi-step sampling budget. Project page: https://mixispeech.solanai.us/\n\n[提交时间: 2026-10-18; 分类: cs.SD, cs.MM, eess.AS]",
-      "url": "https://arxiv.org/abs/2610.25394v1",
-      "award": null,
-      "source": "arxiv",
-      "paper_id": "2610.25394v1",
-      "is_domestic": false,
-      "has_tsinghua": false,
-      "has_peking": false
-    },
-    {
-      "title": "Local Evidence, Global Failure: Diagnosing Speech-Vision Temporal Composition in Audio-Visual Language Models",
-      "authors": [
-        {
-          "name": "Jaehong Myung",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Seunghun Oh",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Unsang Park",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        }
-      ],
-      "abstract": "Audio-visual large language models (AV-LLMs) can fail at full-video speech-vision decisions even when useful visual evidence is locally recoverable. We introduce Temporal Evidence Decomposition (TED), a training-free diagnostic framework that separates local visual verification from speech-relative aggregation. Automatic speech recognition supplies a transcript and utterance interval. TED queries audio-free windows with the transcript for Temporal Alignment and Forecasting, or answer candidates for Cross-Modal Temporal Binding, then aggregates evidence relative to that interval. Across four frozen AV-LLMs on SVHalluc, Temporal Forecasting accuracy rises from 29.3-33.7% under full-video questioning to 79.3-82.2% with TED. Query replacement reduces recovery; the observed anchor remains beneficial when temporal-region availability is held fixed. Physical-isolation and timing-shortcut controls test alternative explanations. The findings distinguish locally recoverable evidence from successful full-video decisions, motivating explicit separation of narration content, utterance timing, and time-indexed visual evidence.\n\n[提交时间: 2026-10-18; 分类: cs.CV, cs.AI, cs.MM]",
-      "url": "https://arxiv.org/abs/2610.25352v1",
-      "award": null,
-      "source": "arxiv",
-      "paper_id": "2610.25352v1",
-      "is_domestic": false,
-      "has_tsinghua": false,
-      "has_peking": false
-    },
-    {
-      "title": "UniAVC: Unified Audio-Video Creation via Progressive Training and Asymmetric Scheduling",
-      "authors": [
-        {
-          "name": "Kien T. Pham",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Yuhao Liu",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Chong Hou Choi",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Zhenqi He",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Yanghao Wang",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Chenyang Lei",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Rui Liu",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Qifeng Chen",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        },
-        {
-          "name": "Long Chen",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        }
-      ],
-      "abstract": "Unified audio-video creation requires a single model capable of text-conditioned joint synthesis, bidirectional cross-modal generation, and instruction-guided editing across both modalities. Existing methods rely heavily on paired corpora, which are scarce for joint generation and even rarer for editing. Consequently, they are spent learning single-branch generative and editing capabilities that abundant unimodal data could readily teach, rather than on the cross-modal coupling. Furthermore, prevailing systems apply a single shared noise schedule to both modalities, neglecting two critical limitations. First, due to the significant discrepancy in information density, video requires prolonged high noise to organize spatial and motion structure, whereas the sparser audio signal can settle earlier during the synthesis process, the dynamics a uniform schedule might compromise. Second, lockstep denoising leaves asymmetric workflows, such as conditioning on one modality to synthesize or edit another, untrained. We present UniAVC, which addresses both obstacles. It first trains each branch on unimodal dataset to full generative and editing competence, and subsequently dedicates paired data to exploit cross-modal correspondence. Modality-decoupled schedulers meanwhile warp the noise schedule independently from a shared timestep, while subtasks with one clean modality directly supervise asymmetric configurations. These settings respectively enable intent-aware editing, which preserves one modality intact while enlisting it to constrain the other, and post-inference self-refinement, which regenerates only an unsatisfactory branch against an accepted one. UniAVC thus spans multiple creation tasks from a single set of weights without task-specific adapters.\n\n[提交时间: 2026-10-17; 分类: cs.CV, cs.MM, cs.SD, eess.AS]",
-      "url": "https://arxiv.org/abs/2610.24791v2",
-      "award": null,
-      "source": "arxiv",
-      "paper_id": "2610.24791v2",
-      "is_domestic": false,
-      "has_tsinghua": false,
-      "has_peking": false
-    },
-    {
-      "title": "Finite-Calendar Admission and Deadline-Aware Pruning for UWB Audio",
-      "authors": [
-        {
-          "name": "Fengyun~Zhang",
-          "affiliations": [],
-          "tags": [],
-          "chinese_name": null
-        }
-      ],
-      "abstract": "Isochronous ultra-wideband (UWB) audio transport must deliver a complete service data unit (SDU) before its presentation deadline; fragment reception rate and aggregate throughput do not directly characterize this objective. We formulate admission and online service over a periodic calendar of finite exchange opportunities, explicitly accounting for fragmented SDUs, bounded attempts, calendar alignment, and timing uncertainty. For equal-duration, freely assignable opportunities, an interval-demand condition characterizes finite-job reservation feasibility, and an earliest-deadline-first construction realizes a feasible reservation. A separate necessary capacity bound identifies loads that cannot sustain complete-SDU delivery even with no transmission errors. For online overload control, we study a deadline-aware policy that discards an SDU when its outstanding fragments exceed the remaining eligible opportunities. Across 3,456 replicated scheduling runs and 432 supplemental sensitivity runs, pruning raises eight-stream burst-loss timely completion from 45.441\\% to 59.399\\%, a paired difference of $13.958\\pm2.080$ percentage points (pointwise 95\\% interval). At four streams, round robin instead attains slightly higher completion, while heavy overload causes pronounced per-stream imbalance. A finite design enumeration and an evaluated multi-stream fragmentation envelope quantify the interaction among scheduling, payload overhead, and capacity. These findings distinguish provable admission conditions from online deadline salvage and expose the aggregate-throughput versus per-stream-service tradeoff in UWB audio scheduling.\n\n[提交时间: 2026-10-17; 分类: eess.AS, cs.MM]",
-      "url": "https://arxiv.org/abs/2610.24762v1",
-      "award": null,
-      "source": "arxiv",
-      "paper_id": "2610.24762v1",
-      "is_domestic": false,
-      "has_tsinghua": false,
-      "has_peking": false
     }
   ],
-  "_cached_at": "2026-11-02T04:42:58.379328"
+  "_cached_at": "2026-11-09T04:55:53.167182"
 }
