@@ -1,6 +1,6 @@
 # 2026年下半年计算机顶会信息报告
 
-> 自动生成时间：2026-11-09 04:56:18
+> 自动生成时间：2026-11-16 05:10:24
 > 数据来源：arXiv（预印本检索）、OpenAlex（机构补全）
 
 ---
@@ -71,21 +71,21 @@
 
 | # | 标题 | 作者 | arXiv |
 |---|------|------|-------|
-| 1 | LEMMO: A Large Electromagnetic Model leveraging Pretrained L... | Mingkai Li, Jiajun Wu, Yihan Mao, Zilin ... | [2611.09476v1](https://arxiv.org/abs/2611.09476v1) |
-| 2 | ENGRAM: From Agent Experience to Weights through Verified Co... | Ruiyi Yang, Zechen Li, Lihuan Li, Du Yin... | [2611.09472v1](https://arxiv.org/abs/2611.09472v1) |
-| 3 | Definitions, Label Names, or Demonstrations? Auditing What G... | Viraj Mishra, Shubham Gupta, Dhruv Gupta... | [2611.09457v1](https://arxiv.org/abs/2611.09457v1) |
-| 4 | From LoRA to Language: Recovering Skill Documents from Adapt... | Saranya Dintakurthy Swadha, Pavan C Shek... | [2611.09454v1](https://arxiv.org/abs/2611.09454v1) |
-| 5 | Not All Entropy Is Equal: Reward-Conditioned Entropy Allocat... | Song Yu, Li Li, Zhenming Wu | [2611.09448v1](https://arxiv.org/abs/2611.09448v1) |
-| 6 | Logit Laundering: Evading Data-Use Auditing in Large Languag... | Ruihan Hu, Wei Luo, Yu-Ming Shang, Jiaka... | [2611.09446v1](https://arxiv.org/abs/2611.09446v1) |
-| 7 | DexDICE: Reconciling Safety and Performance via Dual-Expert ... | Seokin Seo, Sung Kuk Shyn, Minji Seo, Yi... | [2611.09433v1](https://arxiv.org/abs/2611.09433v1) |
-| 8 | Agentic AI for Healthcare Claim Denial Analysis: A Policy-Gr... | Sofia Campos, Carlos Martins, Pedro Pire... | [2611.09423v1](https://arxiv.org/abs/2611.09423v1) |
-| 9 | Typed-Centrality Grounding for Agentic GraphRAG: A Symbolic ... | Rosario Napoli, Antonio Celesti, Massimo... | [2611.09414v1](https://arxiv.org/abs/2611.09414v1) |
-| 10 | SmartBloch-Agent: An Agentic Framework for Automated MRI Seq... | Jiakai Yang, Haoye Zheng, Yixiao Yue, Qi... | [2611.09413v1](https://arxiv.org/abs/2611.09413v1) |
-| 11 | MIRA: Mitigating Pole Geometry Bias in Recurrent Language Mo... | Róisín Luo, Ihsan Ullah, Christian Gagné... | [2611.09412v1](https://arxiv.org/abs/2611.09412v1) |
-| 12 | DataHelix: A CPU-GPU Co-Scheduling Data Plane for Multimodal... | Yuanhe Li, Jiazhen Wu, Dian Ding, Guangt... | [2611.09411v1](https://arxiv.org/abs/2611.09411v1) |
-| 13 | ROAM: Retrieval-Augmented Optimization for Feasible Multi-Da... | Ye Zihao, Lin Xiaoheng | [2611.09407v1](https://arxiv.org/abs/2611.09407v1) |
-| 14 | PhyCAD: Physics-Aware Text-to-CAD Generation via Hierarchica... | Yuxin Cui, Weijie Zheng, Zhengyang Li, H... | [2611.09401v1](https://arxiv.org/abs/2611.09401v1) |
-| 15 | Artificial Shoppers and Attention Competition | Xiaomeng Guo, Fasheng Xu, Xiaoli Zhang | [2611.09399v1](https://arxiv.org/abs/2611.09399v1) |
+| 1 | When to Trust Simulated Patient Responses:Support-Gated Worl... | Yifan Jin, Tao Liu | [2611.18458v1](https://arxiv.org/abs/2611.18458v1) |
+| 2 | Black-Box Uncertainty Quantification for Large Language Mode... | Wang Ma, Debarun Bhattacharjya, Junkyu L... | [2611.18453v1](https://arxiv.org/abs/2611.18453v1) |
+| 3 | Between Obligations and Evidence: A Participatory Study of T... | Helma Torkamaan, Masoud Mansoury, Yanan ... | [2611.18439v1](https://arxiv.org/abs/2611.18439v1) |
+| 4 | Towards Explainable Sleep Stage Classification using Single-... | Gurinder Kaur Sandhu, Jude Koenig, Ankit... | [2611.18434v1](https://arxiv.org/abs/2611.18434v1) |
+| 5 | LECAT: Measuring LLM Category Learning from Pretraining Data | Jimin Mun, Maarten Sap, Yanai Elazar | [2611.18419v1](https://arxiv.org/abs/2611.18419v1) |
+| 6 | CoPre-MoE: Consolidating and Preserving MoE for Multimodal C... | Tao Hu, Ling-Xiang Zhang, Da-Wei Zhou | [2611.18417v1](https://arxiv.org/abs/2611.18417v1) |
+| 7 | Gamer: A Generalist Vision-Language-Action Foundation Model ... | Run Luo, Kuan Zhang, Qi Deng, Yukun Chen... | [2611.18397v1](https://arxiv.org/abs/2611.18397v1) |
+| 8 | Smart Home Agents Make Capable but Unpredictable Grid Operat... | Christopher Terrazas, Eduardo Cotilla-Sa... | [2611.18395v1](https://arxiv.org/abs/2611.18395v1) |
+| 9 | VelServe: Taming Decode Jitters in LLM Inference with Tail-C... | Ishaan Datta, Alind Khare, Koushik Kumar... | [2611.18392v1](https://arxiv.org/abs/2611.18392v1) |
+| 10 | AI-Based Multi-View Echocardiographic Image Synthesis using ... | João Freitas, Anca Balinisteanu, Ahmed Y... | [2611.18375v1](https://arxiv.org/abs/2611.18375v1) |
+| 11 | Vision-Language-Action Models: A Life-Cycle Survey of Design... | Suvarna Kadam, Soran Parsa | [2611.18372v1](https://arxiv.org/abs/2611.18372v1) |
+| 12 | Envisioning Agentic Robotics: A New Era of Robotic Systems | Grid Robotics, :, Qingfeng Lan, Duo Li, ... | [2611.18359v1](https://arxiv.org/abs/2611.18359v1) |
+| 13 | VLAN: Vision-Language Accessible Navigation | Jie Hu, Yu Zheng, Wenzhi Wu, Weixing Fen... | [2611.18346v1](https://arxiv.org/abs/2611.18346v1) |
+| 14 | Causal AI-Driven Secure mmWave Beam Alignment with Defensive... | Nasir Khan, Asmaa Abdallah, Abdulkadir C... | [2611.18321v1](https://arxiv.org/abs/2611.18321v1) |
+| 15 | Experts Across Schemas: Agent-Guided Mixture-of-Relational-E... | Hiren Madhu, Sukanta Ganguly, Kiran Srin... | [2611.18315v1](https://arxiv.org/abs/2611.18315v1) |
 
 ---
 
