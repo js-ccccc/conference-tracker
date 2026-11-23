@@ -1,6 +1,6 @@
 # 2026年下半年计算机顶会信息报告
 
-> 自动生成时间：2026-11-16 05:10:24
+> 自动生成时间：2026-11-23 06:01:28
 > 数据来源：arXiv（预印本检索）、OpenAlex（机构补全）
 
 ---
@@ -71,21 +71,21 @@
 
 | # | 标题 | 作者 | arXiv |
 |---|------|------|-------|
-| 1 | When to Trust Simulated Patient Responses:Support-Gated Worl... | Yifan Jin, Tao Liu | [2611.18458v1](https://arxiv.org/abs/2611.18458v1) |
-| 2 | Black-Box Uncertainty Quantification for Large Language Mode... | Wang Ma, Debarun Bhattacharjya, Junkyu L... | [2611.18453v1](https://arxiv.org/abs/2611.18453v1) |
-| 3 | Between Obligations and Evidence: A Participatory Study of T... | Helma Torkamaan, Masoud Mansoury, Yanan ... | [2611.18439v1](https://arxiv.org/abs/2611.18439v1) |
-| 4 | Towards Explainable Sleep Stage Classification using Single-... | Gurinder Kaur Sandhu, Jude Koenig, Ankit... | [2611.18434v1](https://arxiv.org/abs/2611.18434v1) |
-| 5 | LECAT: Measuring LLM Category Learning from Pretraining Data | Jimin Mun, Maarten Sap, Yanai Elazar | [2611.18419v1](https://arxiv.org/abs/2611.18419v1) |
-| 6 | CoPre-MoE: Consolidating and Preserving MoE for Multimodal C... | Tao Hu, Ling-Xiang Zhang, Da-Wei Zhou | [2611.18417v1](https://arxiv.org/abs/2611.18417v1) |
-| 7 | Gamer: A Generalist Vision-Language-Action Foundation Model ... | Run Luo, Kuan Zhang, Qi Deng, Yukun Chen... | [2611.18397v1](https://arxiv.org/abs/2611.18397v1) |
-| 8 | Smart Home Agents Make Capable but Unpredictable Grid Operat... | Christopher Terrazas, Eduardo Cotilla-Sa... | [2611.18395v1](https://arxiv.org/abs/2611.18395v1) |
-| 9 | VelServe: Taming Decode Jitters in LLM Inference with Tail-C... | Ishaan Datta, Alind Khare, Koushik Kumar... | [2611.18392v1](https://arxiv.org/abs/2611.18392v1) |
-| 10 | AI-Based Multi-View Echocardiographic Image Synthesis using ... | João Freitas, Anca Balinisteanu, Ahmed Y... | [2611.18375v1](https://arxiv.org/abs/2611.18375v1) |
-| 11 | Vision-Language-Action Models: A Life-Cycle Survey of Design... | Suvarna Kadam, Soran Parsa | [2611.18372v1](https://arxiv.org/abs/2611.18372v1) |
-| 12 | Envisioning Agentic Robotics: A New Era of Robotic Systems | Grid Robotics, :, Qingfeng Lan, Duo Li, ... | [2611.18359v1](https://arxiv.org/abs/2611.18359v1) |
-| 13 | VLAN: Vision-Language Accessible Navigation | Jie Hu, Yu Zheng, Wenzhi Wu, Weixing Fen... | [2611.18346v1](https://arxiv.org/abs/2611.18346v1) |
-| 14 | Causal AI-Driven Secure mmWave Beam Alignment with Defensive... | Nasir Khan, Asmaa Abdallah, Abdulkadir C... | [2611.18321v1](https://arxiv.org/abs/2611.18321v1) |
-| 15 | Experts Across Schemas: Agent-Guided Mixture-of-Relational-E... | Hiren Madhu, Sukanta Ganguly, Kiran Srin... | [2611.18315v1](https://arxiv.org/abs/2611.18315v1) |
+| 1 | Optimal Linear Regression Without a Variance | Artin Tajdini, Jasper C. H. Lee, Jonatha... | [2611.27983v1](https://arxiv.org/abs/2611.27983v1) |
+| 2 | Non-penetrating World Models | Yuhang Dai, Yinwei Wu, Ziyue Lin, Han Ji... | [2611.27963v1](https://arxiv.org/abs/2611.27963v1) |
+| 3 | Model Carving: Training Transformers That Optimize Their Own... | Kaden Zheng, Pratyusha Sharma | [2611.27962v1](https://arxiv.org/abs/2611.27962v1) |
+| 4 | BioEmu2: Scalable Emulation of Biomolecular Dynamics | Michael Gastegger, Adam E. Foster, José ... | [2611.27924v1](https://arxiv.org/abs/2611.27924v1) |
+| 5 | SUAF: Spectral Universal Advantage Features for Zero-Shot Po... | Huaze Tang, Runqing Miao, Tianren Peng, ... | [2611.27919v1](https://arxiv.org/abs/2611.27919v1) |
+| 6 | StereoVLM: Binocular Vision-Language Models for Metric 3D Sp... | Chi Yan, Guoyang Zhao, Wentao Yuan, Yixi... | [2611.27915v1](https://arxiv.org/abs/2611.27915v1) |
+| 7 | Star Panoptic Quality: Selectively Evaluating Split and Merg... | Erik Großkopf, Paula Tamara Buzduga, Hen... | [2611.27913v1](https://arxiv.org/abs/2611.27913v1) |
+| 8 | Functional Depth Is Learned: Isolating the Computation That ... | JaeSeong Kim, KyungTae Lim | [2611.27911v1](https://arxiv.org/abs/2611.27911v1) |
+| 9 | Decision Columns as an Index: Interpretable Embeddings for E... | Aadharsh Kannan, Robert Bruckner, Philip... | [2611.27910v1](https://arxiv.org/abs/2611.27910v1) |
+| 10 | The Dual-Tier Sentiment Framework: Scalable Multimodal UX At... | Yi Ding, Gaurav Kumar, Rui Min, Isabella... | [2611.27899v1](https://arxiv.org/abs/2611.27899v1) |
+| 11 | TEA-Bench-BR: Can Coding Agents Turn a Branching Clinical Sp... | Marcio Andre de Souza Estevam | [2611.27895v1](https://arxiv.org/abs/2611.27895v1) |
+| 12 | Speculative Decoding Is Less Speculative Than You Think | Guanning Zeng, Andrea Zanette | [2611.27891v1](https://arxiv.org/abs/2611.27891v1) |
+| 13 | LesionAgent: Training-Free Agentic Tumor Tracking and Respon... | Maximilian Rokuss, Jeya Maria Jose Valan... | [2611.27876v1](https://arxiv.org/abs/2611.27876v1) |
+| 14 | Beyond Visual Fidelity: Comparing Categorical and Continuous... | Sarah Parisot, Melanie Fernandez Pradier... | [2611.27870v1](https://arxiv.org/abs/2611.27870v1) |
+| 15 | Integrating Generative Artificial Intelligence with Learning... | Malithi Nawarathne, Prasanna Haddela, Nu... | [2611.27868v1](https://arxiv.org/abs/2611.27868v1) |
 
 ---
 
@@ -251,21 +251,21 @@
 
 | # | 标题 | 作者 | arXiv |
 |---|------|------|-------|
-| 1 | On Agentic Manipulation Policies | Chen Chen, Omid Bagherieh, Naveen Nikama... | [2611.09892v1](https://arxiv.org/abs/2611.09892v1) |
-| 2 | CPU-ARC: Agentic Reasoning Caching for on-CPU Reasoning Reus... | Peter Belcak, Greg Heinrich, Saurav Mura... | [2611.09891v1](https://arxiv.org/abs/2611.09891v1) |
-| 3 | On the Reliability of Majority-Vote Pseudo-Labels in Test-Ti... | Haoyu Wang, Ru Wang, Yuanyuan Wang, Jiax... | [2611.09872v1](https://arxiv.org/abs/2611.09872v1) |
-| 4 | GRAC: Graph-Based Retrieval-Augmented Captioning for Surgica... | Rochak Dhakal, Chen Zhao, Soup Cobb, Xin... | [2611.09866v1](https://arxiv.org/abs/2611.09866v1) |
-| 5 | Grasp-TAGS: Task-Aware Grasp Selection via Critic Distillati... | Xun Tu, Minghao Zou, Karthik Desingh | [2611.09864v1](https://arxiv.org/abs/2611.09864v1) |
-| 6 | Flow-Guided Target-Space Alignment via Path Consistency | Ruizhi Yuan, Zeqiu Yu, Wei Gao, Wei Chen... | [2611.09863v1](https://arxiv.org/abs/2611.09863v1) |
-| 7 | Ensemble Methodology for Reference-Free Confidence Estimatio... | Marco Colombo, Balaji A Jayaram, Sowmyak... | [2611.09846v1](https://arxiv.org/abs/2611.09846v1) |
-| 8 | Can Agentic Systems Close the Gap in Radiology with Producti... | Aubin Charley, Julien Khlaut, Charles Co... | [2611.09836v1](https://arxiv.org/abs/2611.09836v1) |
-| 9 | BitDecoding-FP4: Native FP4 KV Cache Decoding via Algorithm-... | Dayou Du, Woon Yee Ng, Guangming Sheng, ... | [2611.09825v1](https://arxiv.org/abs/2611.09825v1) |
-| 10 | Discovering formally verified quantum programs with AI | Sergey Shirobokov, Ben Jaderberg, Kateri... | [2611.09822v1](https://arxiv.org/abs/2611.09822v1) |
-| 11 | Generative Latent Priors for Interpreting and Steering Prote... | Daniel Hinjos, Lucía Urcelay | [2611.09818v1](https://arxiv.org/abs/2611.09818v1) |
-| 12 | Scaling Graph Similarity Learning with Graph Neural Networks | Ahmet Tüzen, Helge Langseth, Kjetil Nørv... | [2611.09805v1](https://arxiv.org/abs/2611.09805v1) |
-| 13 | Maya a1: Do the Options Read the Model, or Does Their Positi... | Mohammed Nayeem Khan, Logesh L | [2611.09803v1](https://arxiv.org/abs/2611.09803v1) |
-| 14 | When Instruction Files Go Stale: Documentation Debt and Hidd... | Tural Mehtiyev, Biruk Tadesse, Lawrence ... | [2611.09802v1](https://arxiv.org/abs/2611.09802v1) |
-| 15 | Test-Time Compute Scales Better with Parallel Agent Teams | Junlin Wang, Haozhe Chen, Ang Li, Rahul ... | [2611.09798v1](https://arxiv.org/abs/2611.09798v1) |
+| 1 | Optimal Linear Regression Without a Variance | Artin Tajdini, Jasper C. H. Lee, Jonatha... | [2611.27983v1](https://arxiv.org/abs/2611.27983v1) |
+| 2 | Non-penetrating World Models | Yuhang Dai, Yinwei Wu, Ziyue Lin, Han Ji... | [2611.27963v1](https://arxiv.org/abs/2611.27963v1) |
+| 3 | Model Carving: Training Transformers That Optimize Their Own... | Kaden Zheng, Pratyusha Sharma | [2611.27962v1](https://arxiv.org/abs/2611.27962v1) |
+| 4 | BioEmu2: Scalable Emulation of Biomolecular Dynamics | Michael Gastegger, Adam E. Foster, José ... | [2611.27924v1](https://arxiv.org/abs/2611.27924v1) |
+| 5 | SUAF: Spectral Universal Advantage Features for Zero-Shot Po... | Huaze Tang, Runqing Miao, Tianren Peng, ... | [2611.27919v1](https://arxiv.org/abs/2611.27919v1) |
+| 6 | StereoVLM: Binocular Vision-Language Models for Metric 3D Sp... | Chi Yan, Guoyang Zhao, Wentao Yuan, Yixi... | [2611.27915v1](https://arxiv.org/abs/2611.27915v1) |
+| 7 | Star Panoptic Quality: Selectively Evaluating Split and Merg... | Erik Großkopf, Paula Tamara Buzduga, Hen... | [2611.27913v1](https://arxiv.org/abs/2611.27913v1) |
+| 8 | Functional Depth Is Learned: Isolating the Computation That ... | JaeSeong Kim, KyungTae Lim | [2611.27911v1](https://arxiv.org/abs/2611.27911v1) |
+| 9 | Decision Columns as an Index: Interpretable Embeddings for E... | Aadharsh Kannan, Robert Bruckner, Philip... | [2611.27910v1](https://arxiv.org/abs/2611.27910v1) |
+| 10 | The Dual-Tier Sentiment Framework: Scalable Multimodal UX At... | Yi Ding, Gaurav Kumar, Rui Min, Isabella... | [2611.27899v1](https://arxiv.org/abs/2611.27899v1) |
+| 11 | TEA-Bench-BR: Can Coding Agents Turn a Branching Clinical Sp... | Marcio Andre de Souza Estevam | [2611.27895v1](https://arxiv.org/abs/2611.27895v1) |
+| 12 | Speculative Decoding Is Less Speculative Than You Think | Guanning Zeng, Andrea Zanette | [2611.27891v1](https://arxiv.org/abs/2611.27891v1) |
+| 13 | LesionAgent: Training-Free Agentic Tumor Tracking and Respon... | Maximilian Rokuss, Jeya Maria Jose Valan... | [2611.27876v1](https://arxiv.org/abs/2611.27876v1) |
+| 14 | Beyond Visual Fidelity: Comparing Categorical and Continuous... | Sarah Parisot, Melanie Fernandez Pradier... | [2611.27870v1](https://arxiv.org/abs/2611.27870v1) |
+| 15 | Integrating Generative Artificial Intelligence with Learning... | Malithi Nawarathne, Prasanna Haddela, Nu... | [2611.27868v1](https://arxiv.org/abs/2611.27868v1) |
 
 ---
 
