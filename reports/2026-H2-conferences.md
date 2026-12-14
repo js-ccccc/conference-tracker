@@ -1,6 +1,6 @@
 # 2026年下半年计算机顶会信息报告
 
-> 自动生成时间：2026-12-07 06:33:26
+> 自动生成时间：2026-12-14 12:43:31
 > 数据来源：arXiv（预印本检索）、OpenAlex（机构补全）
 
 ---
@@ -35,21 +35,21 @@
 
 | # | 标题 | 作者 | arXiv |
 |---|------|------|-------|
-| 1 | LLM-Enhanced Multi-Hypergraph Diffusion Network for API Reco... | Haobing Liu, Haishuo Han, Yanmin Zhu, Ya... | [2612.07840v1](https://arxiv.org/abs/2612.07840v1) |
-| 2 | Beyond Query Resampling: Reference-Pool Intervals for System... | Tengfei Shao | [2612.07802v1](https://arxiv.org/abs/2612.07802v1) |
-| 3 | BAD: Backtracking Autoregressive Decoding in Generative Reco... | Zhe Li, Weiqin Yang, Bohao Wang, Haibo X... | [2612.07775v1](https://arxiv.org/abs/2612.07775v1) |
-| 4 | Plasmod: An Agent-Native Database for Event-Derived Memory, ... | Zhenke Duan, Yongsheng Yang, Bo Hu, Fang... | [2612.07772v1](https://arxiv.org/abs/2612.07772v1) |
-| 5 | Vision-Language Identity Reranking for Text-to-Image Person ... | Jiayi Ni, Zac Wang, Cheng-Yen Yang, Suji... | [2612.07762v1](https://arxiv.org/abs/2612.07762v1) |
-| 6 | PredLock: a Static Code Analysis Framework for Detecting Dat... | Sadeem Alsudais, Rawan Alkhalawi | [2612.07643v1](https://arxiv.org/abs/2612.07643v1) |
-| 7 | Familiarity-Aware Score Adjustment for Recommendation: An Em... | Liang Chen | [2612.07549v1](https://arxiv.org/abs/2612.07549v1) |
-| 8 | EdgeVDB: A 324 KB Vector Database for Sub-Millisecond On-Dev... | Jigyansha Jeevan Rout, Amlan Anurag | [2612.07423v1](https://arxiv.org/abs/2612.07423v1) |
-| 9 | Lower Bounds and Linear-Time Dichotomies for Conjunctive Que... | Kyle Deeds, Timo Camillo Merkl, Daniel P... | [2612.07381v1](https://arxiv.org/abs/2612.07381v1) |
-| 10 | Interpretable Exercise Recommendation through Stochastic Con... | Liam Cregg, John Lygeros | [2612.07250v1](https://arxiv.org/abs/2612.07250v1) |
-| 11 | ChunkingVDR: Bridging Page-Level and Token-Level Visual Docu... | Zeliang Li, Xiaofen Xing, Kailing Guo, J... | [2612.07150v1](https://arxiv.org/abs/2612.07150v1) |
-| 12 | EmojiCorpusAnalyzer (ECA): An Index and Retrieval Workbench ... | Chuyue Zheng, Xiaodong Yang, Bingkun Yu | [2612.07075v1](https://arxiv.org/abs/2612.07075v1) |
-| 13 | Cost-Gated Semantic Query Plan Arbitration and Calibrated Dy... | Madhulatha Mandarapu, Sandeep Kunkunuru | [2612.07061v1](https://arxiv.org/abs/2612.07061v1) |
-| 14 | Reranking Misses the Bridge: Diagnosing Multi-Hop RAG Failur... | Jeewoo Yoon, Seong Choi, Jinyoung Han | [2612.06892v1](https://arxiv.org/abs/2612.06892v1) |
-| 15 | CohesER: Cohesive Aggregation for Efficient Entity Resolutio... | Haitong Tang, Haoyu Wang, Jiajie Fu, Xia... | [2612.06806v1](https://arxiv.org/abs/2612.06806v1) |
+| 1 | GReDI: Relational Database Imputation via Conditional Hetero... | Yaqi Yang, Ziqi Xu, Yongli Ren, Xin Zhen... | [2612.18850v1](https://arxiv.org/abs/2612.18850v1) |
+| 2 | An Improved RDF Representation of the Asset Administration S... | Stephan Grimm, Hossein Rimaz, Ken Wenzel... | [2612.18698v1](https://arxiv.org/abs/2612.18698v1) |
+| 3 | Machine-Checking Two Years of Database Theory Complexity Res... | Pierre Senellart, Anton Gnatenko | [2612.18682v1](https://arxiv.org/abs/2612.18682v1) |
+| 4 | New Compilation Lower Bounds for Lineages | Stefan Mengel, Harry Vinall-Smeeth | [2612.18629v1](https://arxiv.org/abs/2612.18629v1) |
+| 5 | Cypher2Text: Schema-Guided Generation with Structural Encodi... | Sriom Chakrabarti, Arijit Khan, Borun Sh... | [2612.18626v1](https://arxiv.org/abs/2612.18626v1) |
+| 6 | Design Patent Prior-Art Retrieval Grounded in Examiner Citat... | Youjin Jung, Noah Lee, Hyun-seok Min, Su... | [2612.18571v1](https://arxiv.org/abs/2612.18571v1) |
+| 7 | Lost in the Expansion: Anchor-Guided Tuning for Expansion-Ro... | Jiacheng Zhu, Bing Li, Chenfeifei Zhu, J... | [2612.18476v1](https://arxiv.org/abs/2612.18476v1) |
+| 8 | Recursive Dense Retrieval | Justus-Jonas Erker, Indraneil Paul, Nish... | [2612.18472v1](https://arxiv.org/abs/2612.18472v1) |
+| 9 | SnapIR: Capturing Web Search Over Time | Jüri Keller, Alisa Rieger, Timo Breuer, ... | [2612.18464v1](https://arxiv.org/abs/2612.18464v1) |
+| 10 | Temporal Dynamics of Topical Relevance | Jüri Keller, Alisa Rieger, Timo Breuer, ... | [2612.18447v1](https://arxiv.org/abs/2612.18447v1) |
+| 11 | MeTeoR++: Parallel Materialisation of DatalogMTL Programs | Zhenxing Liu, Dingqi Chen, Yushan Li, Ji... | [2612.18357v1](https://arxiv.org/abs/2612.18357v1) |
+| 12 | ADMIT: Support-Gated Memory-Write Admission for Document QA ... | Joongmin Shin, Gyuho Shim, Hyeonseok Moo... | [2612.18217v1](https://arxiv.org/abs/2612.18217v1) |
+| 13 | Proof-Carrying Claims: Claim-Level Verification for LLM Data... | Aivin V. Solatorio, Rafael Macalaba | [2612.18116v1](https://arxiv.org/abs/2612.18116v1) |
+| 14 | CEMA: Cross-Entity Multimodal Alignment for Local-Life Note ... | Yi Zou, Siyuan Wang, Zhuang Yan, Pengjie... | [2612.18101v1](https://arxiv.org/abs/2612.18101v1) |
+| 15 | Code$\times$KT: A Unified Framework for Programming Knowledg... | Shuaishuai Zu, Jihao Zhao, Biao Qin | [2612.18091v1](https://arxiv.org/abs/2612.18091v1) |
 
 ---
 
@@ -71,21 +71,21 @@
 
 | # | 标题 | 作者 | arXiv |
 |---|------|------|-------|
-| 1 | AOPSI: Assisted On-Policy Self-Improvement for World Action ... | Jaden Park, Yiqun Mei, Yong Jae Lee, Shr... | [2612.07980v1](https://arxiv.org/abs/2612.07980v1) |
-| 2 | PANAME: An Open-Source Library for Evaluating the Privacy of... | Raphaël Couronné, Nicolas Berkouk, Benoî... | [2612.07943v1](https://arxiv.org/abs/2612.07943v1) |
-| 3 | Denoising Predictive Coding: End-to-End Generative World Mod... | Dongwon Kim, Yeho Gwon, Gawon Seo, Ying ... | [2612.07941v1](https://arxiv.org/abs/2612.07941v1) |
-| 4 | UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof O... | Xinyu Guo, Zelin Zhao, Cassie S. Mitchel... | [2612.07926v1](https://arxiv.org/abs/2612.07926v1) |
-| 5 | Formatting Instructions For Workshop on Neural Network Artif... | Amartya Hatua | [2612.07921v1](https://arxiv.org/abs/2612.07921v1) |
-| 6 | AI Agents Can Self-Govern | Davide Paglieri, Dmitry Nikulin, Michael... | [2612.07908v1](https://arxiv.org/abs/2612.07908v1) |
-| 7 | Sparse Autoencoder Features Causally Influence Active-Site T... | Amartya Hatua, Ashley Nicole Babjac, Adr... | [2612.07896v1](https://arxiv.org/abs/2612.07896v1) |
-| 8 | Context-Aware Generative Imputation for Robust Multimodal Le... | Jungwon Choi, Juho Lee | [2612.07894v1](https://arxiv.org/abs/2612.07894v1) |
-| 9 | No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents | Yi-Chia Chen, Simon Frieder | [2612.07885v1](https://arxiv.org/abs/2612.07885v1) |
-| 10 | General-purpose language models predict variant effects acro... | Yanjie Huang, Mengyan Chen, Yunpeng Xia,... | [2612.07874v1](https://arxiv.org/abs/2612.07874v1) |
-| 11 | PathoVERA: Learning and Using Visual Evidence for Generaliza... | Sameer Ambekar, Gexin Huang, Myeongkyun ... | [2612.07869v1](https://arxiv.org/abs/2612.07869v1) |
-| 12 | Learned Behavior as Ambient Authority: Confining Cross-Conte... | Faouzi El Yagoubi, Alejandro Quintero, R... | [2612.07857v1](https://arxiv.org/abs/2612.07857v1) |
-| 13 | Unifying Reasoning and Planning through Energy Minimization | Adrian Rodriguez, Angelica Kim, Yunhui G... | [2612.07853v1](https://arxiv.org/abs/2612.07853v1) |
-| 14 | Beyond Pixels: Grounding Video World Models with State-Centr... | Alyx Liao, Vaclav Volhejn, Amelie Royer | [2612.07837v1](https://arxiv.org/abs/2612.07837v1) |
-| 15 | Misconceptions in CS Students' Mental Models of AI Code Comp... | Rahad Arman Nabid, Mounika Ravi Hospet, ... | [2612.07827v1](https://arxiv.org/abs/2612.07827v1) |
+| 1 | SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reco... | Qinpei Luo, Ruichun Ma, Xinyu Zhang, Lil... | [2612.19037v1](https://arxiv.org/abs/2612.19037v1) |
+| 2 | PLAMI: Efficient Robot Agents for Long-Horizon Manipulation | Sara Pieri, Paul Pacaud, Josef Sivic, Sh... | [2612.19034v1](https://arxiv.org/abs/2612.19034v1) |
+| 3 | Beyond Compliance: Norm Internalisation in Multi-Agent Syste... | Yining Yuan, Weiru Liu, Nirav Ajmeri | [2612.19031v1](https://arxiv.org/abs/2612.19031v1) |
+| 4 | EigenMark : Robust and Undetectable Image Watermarking | Syamantak Kumar, Brian Jiang, Noah Golow... | [2612.19030v1](https://arxiv.org/abs/2612.19030v1) |
+| 5 | A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Ec... | Dheeraj Vattikonda, Michael Noukhovitch,... | [2612.19026v1](https://arxiv.org/abs/2612.19026v1) |
+| 6 | PolyCoSci: A Recurrent Agent Harness for Polymer Discovery w... | Guoyue Xu, Renzheng Zhang, Yuhan Liu, So... | [2612.19022v1](https://arxiv.org/abs/2612.19022v1) |
+| 7 | HarnessKG: Evolving Hypergraph Memory for LLM Context Engine... | João Viterbo Vieira, José P. Carvalho, A... | [2612.19018v1](https://arxiv.org/abs/2612.19018v1) |
+| 8 | Mathematica Incognita: Characterizing Open-Ended Mathematica... | Sabrina Reguyal, Noah D. Goodman | [2612.19017v1](https://arxiv.org/abs/2612.19017v1) |
+| 9 | SSTC: Towards a Fundamental Understanding of Sample-Specific... | Jianyao Yin, Luca Arnaboldi, Pascal Berr... | [2612.19015v1](https://arxiv.org/abs/2612.19015v1) |
+| 10 | Topology Governs Steerability: Geometry and Causal Control o... | Vishal Das, Vivek Khetan | [2612.18975v1](https://arxiv.org/abs/2612.18975v1) |
+| 11 | Targeted Neuron Editing Reduces Group Performance Gaps in Tr... | Jehad A. Yasin, Tamam Alsarhan | [2612.18958v1](https://arxiv.org/abs/2612.18958v1) |
+| 12 | Containing Rogue AI Swarms with Defender Agents | Reworr, Sree Sharvesh, Sid Black, Asa Co... | [2612.18956v1](https://arxiv.org/abs/2612.18956v1) |
+| 13 | When Should a NOVA Classifier Abstain? Benchmarking Model Un... | Saqib Hussain Bangash, Tanzeel Abbas, Mu... | [2612.18949v1](https://arxiv.org/abs/2612.18949v1) |
+| 14 | Agentic Intelligence at the Edge: Lifecycles, Orchestration,... | Suhib Bani Melhem, Muhammed Golec, Abdul... | [2612.18928v1](https://arxiv.org/abs/2612.18928v1) |
+| 15 | TRACER: Dual Evidence Modeling for Generalizable Image Forge... | Shiyun Lang, Haisu Guan, Yuliang Liu | [2612.18922v1](https://arxiv.org/abs/2612.18922v1) |
 
 ---
 
@@ -107,21 +107,21 @@
 
 | # | 标题 | 作者 | arXiv |
 |---|------|------|-------|
-| 1 | StereoViT: Stereo Vision Transformer for Robust Robot Manipu... | Dingxi Zhang, Alexey Gavryushin, Bernt S... | [2612.07985v1](https://arxiv.org/abs/2612.07985v1) |
-| 2 | Predicting Final Model Behavior with Function Coordinates is... | George Stoica, Yashas Samaga, Ali Farhad... | [2612.07984v1](https://arxiv.org/abs/2612.07984v1) |
-| 3 | ReGIC: Reciprocal Geometry Guidance with Image-Layer Couplin... | Jaehyeok Kim, Dan Xu | [2612.07983v1](https://arxiv.org/abs/2612.07983v1) |
-| 4 | Testing the Limits of Neutrino-Assisted Early Dark Energy | Mary Gerhardinger, Tanvi Karwal, Justin ... | [2612.07982v1](https://arxiv.org/abs/2612.07982v1) |
-| 5 | PIVOT: A Unified Agentic Framework for Streaming Long-Video ... | Qiushi Lyu, Qianlan Yang, Ziqi Pang, Don... | [2612.07981v1](https://arxiv.org/abs/2612.07981v1) |
-| 6 | AOPSI: Assisted On-Policy Self-Improvement for World Action ... | Jaden Park, Yiqun Mei, Yong Jae Lee, Shr... | [2612.07980v1](https://arxiv.org/abs/2612.07980v1) |
-| 7 | Transfer learning of superhard to flexible wide band gap ino... | Roopshree Banchode, Swayam Mohta, Raghun... | [2612.07979v1](https://arxiv.org/abs/2612.07979v1) |
-| 8 | The Fay-Feuer gamma interval for weighted sums of Poisson co... | Yuta Nonomiya | [2612.07978v1](https://arxiv.org/abs/2612.07978v1) |
-| 9 | A symmetry-based principle for non-Hermitian Dirac cone flat... | Juan Pablo Esparza, Vladimir Juričić | [2612.07977v1](https://arxiv.org/abs/2612.07977v1) |
-| 10 | Re-Aim: Correcting Trajectory Drift in Frozen Video World Mo... | Alican Karaomer, Yordanka Velikova, Limi... | [2612.07976v1](https://arxiv.org/abs/2612.07976v1) |
-| 11 | Optimal Bilinear Complexity for Thin Rectangular Matrix Mult... | Keewoo Lee | [2612.07975v1](https://arxiv.org/abs/2612.07975v1) |
-| 12 | What Dating Apps Show About Us: A Sociotechnical Measurement... | Ayush Daga, Laraib Asif, Sanchari Das | [2612.07974v1](https://arxiv.org/abs/2612.07974v1) |
-| 13 | Integrable Landau--Zener Hamiltonians of Majorana fermions | Bhavay Tyagi, Nikolai A. Sinitsyn | [2612.07973v1](https://arxiv.org/abs/2612.07973v1) |
-| 14 | Geometric Graph Editing on the Line with Prescribed Proximit... | Bodhayan Roy, Vorapong Suppakitpaisarn | [2612.07972v1](https://arxiv.org/abs/2612.07972v1) |
-| 15 | Rapid solidification of the mushy magma ocean traps water in... | Yoshinori Miyazaki | [2612.07971v1](https://arxiv.org/abs/2612.07971v1) |
+| 1 | ArcheOne-3D: Grounding Any 3D Object in the Wild | Dingkang Liang, Sifan Tu, Yilin Zhao, Lu... | [2612.19038v1](https://arxiv.org/abs/2612.19038v1) |
+| 2 | SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reco... | Qinpei Luo, Ruichun Ma, Xinyu Zhang, Lil... | [2612.19037v1](https://arxiv.org/abs/2612.19037v1) |
+| 3 | PLAMI: Efficient Robot Agents for Long-Horizon Manipulation | Sara Pieri, Paul Pacaud, Josef Sivic, Sh... | [2612.19034v1](https://arxiv.org/abs/2612.19034v1) |
+| 4 | FaceDiP: Identity-Level Differential Privacy for Massive Sca... | Ünsal Öztürk, Hatef Otroshi Shahreza, Sé... | [2612.19012v1](https://arxiv.org/abs/2612.19012v1) |
+| 5 | Monocular-Inertial Multi-Gate State Estimation for Real-Time... | Rodrigo Da-Silva-Gomez, Javier Melero-De... | [2612.19001v1](https://arxiv.org/abs/2612.19001v1) |
+| 6 | What, Where, Why: Explainable Weight-Space Debiasing of Visi... | Matteo Morellini, Francesco Gentile, Dav... | [2612.18990v1](https://arxiv.org/abs/2612.18990v1) |
+| 7 | Looking Without Seeing: Visual Grounding Is Frozen at the Pr... | Mahyar Ghazanfari, Milad Heidari Sorkheh... | [2612.18988v1](https://arxiv.org/abs/2612.18988v1) |
+| 8 | Action-Conditioned Video World Model as a Generalist Robotic... | Weiyang Jin, Haoyu Wu, Songchun Zhang, J... | [2612.18985v1](https://arxiv.org/abs/2612.18985v1) |
+| 9 | Topology Governs Steerability: Geometry and Causal Control o... | Vishal Das, Vivek Khetan | [2612.18975v1](https://arxiv.org/abs/2612.18975v1) |
+| 10 | Qwen-Image-2.1: A General, Fast, and Strong Open Image Gener... | Shengming Yin, Zhening Liu, Ningyuan Tan... | [2612.18943v1](https://arxiv.org/abs/2612.18943v1) |
+| 11 | There and Back Again: Higher-Order Bidirectional Consistency... | Krishna Srikar Durbha, Shashank Gupta, A... | [2612.18933v1](https://arxiv.org/abs/2612.18933v1) |
+| 12 | TRACER: Dual Evidence Modeling for Generalizable Image Forge... | Shiyun Lang, Haisu Guan, Yuliang Liu | [2612.18922v1](https://arxiv.org/abs/2612.18922v1) |
+| 13 | Filament-Level Fusion of Whole-Disk U-Nets with a Learned Ca... | Elian Alfonso Lopez Preciado | [2612.18911v1](https://arxiv.org/abs/2612.18911v1) |
+| 14 | No More Half Measures: CT Report Generation Needs Location, ... | Maulik Chevli, Johannes Brandt, Rickmer ... | [2612.18892v1](https://arxiv.org/abs/2612.18892v1) |
+| 15 | MOD-ISP: A Modular, Open, and Differentiable Image Signal Pr... | Karanpreet Raja, SaiKiran Tedla, Michael... | [2612.18891v1](https://arxiv.org/abs/2612.18891v1) |
 
 ---
 
@@ -143,21 +143,21 @@
 
 | # | 标题 | 作者 | arXiv |
 |---|------|------|-------|
-| 1 | AOPSI: Assisted On-Policy Self-Improvement for World Action ... | Jaden Park, Yiqun Mei, Yong Jae Lee, Shr... | [2612.07980v1](https://arxiv.org/abs/2612.07980v1) |
-| 2 | A Simple World Action Model | Haodong Li, Shaoteng Liu, Wei Huang, Tia... | [2612.07966v1](https://arxiv.org/abs/2612.07966v1) |
-| 3 | Denoising Predictive Coding: End-to-End Generative World Mod... | Dongwon Kim, Yeho Gwon, Gawon Seo, Ying ... | [2612.07941v1](https://arxiv.org/abs/2612.07941v1) |
-| 4 | Kinematically Constrained Marching for Optimal Reeds-Shepp N... | Ibrahim Ibrahim, Wilm Decré, Jan Swevers | [2612.07939v1](https://arxiv.org/abs/2612.07939v1) |
-| 5 | Cléo: From Robot-Use To Robot-Dev Agents | Junyi Zhang, Wenli Xiao, Zihan Wang, Jia... | [2612.07934v1](https://arxiv.org/abs/2612.07934v1) |
-| 6 | Spectral-Aware Multi-Object Tracking in Harsh Aerial Percept... | Leandro Di Bella, Joseph Mimassi, Leon D... | [2612.07930v1](https://arxiv.org/abs/2612.07930v1) |
-| 7 | Learning Stunt Driving for Safe Autonomous Agile Maneuvers | Aliasghar Arab, Mohammad Rahimi Goloujeh... | [2612.07925v1](https://arxiv.org/abs/2612.07925v1) |
-| 8 | TempoLAM: Stable Event Content and Adaptive Temporal Alignme... | Ziheng Xu, Huaidong Zhang | [2612.07906v1](https://arxiv.org/abs/2612.07906v1) |
-| 9 | Perception-Driven Control Barrier Functions via Geometric In... | Yiqing Fan, John Wen | [2612.07820v1](https://arxiv.org/abs/2612.07820v1) |
-| 10 | Dynamic Ergodic Sampling for Reconstructing Pollutant Plumes... | Farhad Ibrahimzade, James Zhu, Pinhas Be... | [2612.07807v1](https://arxiv.org/abs/2612.07807v1) |
-| 11 | Belief-Based Geometric Policy Composition for Shared Autonom... | Kay Pompetzki, Cristiana de Farias, Joao... | [2612.07790v1](https://arxiv.org/abs/2612.07790v1) |
-| 12 | Invariance Is Not Enough: Action-Grounding for Distractor-Ro... | Jing Li, Ziying Song | [2612.07779v1](https://arxiv.org/abs/2612.07779v1) |
-| 13 | MorphMPC: Morphology-Aware Dexterity Transfer Across Embodim... | Chenchang Li, Wanxin Jin, Haoyong Yu | [2612.07741v1](https://arxiv.org/abs/2612.07741v1) |
-| 14 | LiteVA: A Compact Task-Conditioned Vision-Action Policy for ... | Bo Zhan, Junhao Tan, Rouru Ruan, Heshuai... | [2612.07734v1](https://arxiv.org/abs/2612.07734v1) |
-| 15 | One Reeds--Shepp Primitive at a Time: Learning Long-Horizon ... | Ibrahim Ibrahim, Wilm Decré | [2612.07732v1](https://arxiv.org/abs/2612.07732v1) |
+| 1 | PLAMI: Efficient Robot Agents for Long-Horizon Manipulation | Sara Pieri, Paul Pacaud, Josef Sivic, Sh... | [2612.19034v1](https://arxiv.org/abs/2612.19034v1) |
+| 2 | Visual Thought Action Model: Grounding Video Foundation Mode... | Juncheng Mu, Chengyu Bai, Longfei Li, Ch... | [2612.19032v1](https://arxiv.org/abs/2612.19032v1) |
+| 3 | Monocular-Inertial Multi-Gate State Estimation for Real-Time... | Rodrigo Da-Silva-Gomez, Javier Melero-De... | [2612.19001v1](https://arxiv.org/abs/2612.19001v1) |
+| 4 | PINE: Learning Humanoid State Estimation from Collocation Po... | Seokju Lee, Jeongtae Lee, Jeonghyeok Lim... | [2612.18951v1](https://arxiv.org/abs/2612.18951v1) |
+| 5 | Asymptotically Optimal Sampling-Based Motion Planning by Any... | Yi Wang, Eyal Weiss, Sven Koenig, Oren S... | [2612.18940v1](https://arxiv.org/abs/2612.18940v1) |
+| 6 | Simulation and Planning of Soft Growing Robots with Movable ... | Derek D. McTume, Yitian Gao, Laura H. Bl... | [2612.18926v1](https://arxiv.org/abs/2612.18926v1) |
+| 7 | Autonomous Blood Suction in Robot-Assisted Minimally Invasiv... | Chang Zhou, Zhefeng Huang, Mohammad Haji... | [2612.18894v1](https://arxiv.org/abs/2612.18894v1) |
+| 8 | DexAnchor: Relation-Space Retargeting for Body-Referenced Ge... | Gilbert Tanner, Matthias Heyrman, Mayank... | [2612.18819v1](https://arxiv.org/abs/2612.18819v1) |
+| 9 | Reinforcement Learning of Reduced-Order Models for Frontal-P... | Harsha Karunanayaka, Mohammad H. Mahoor,... | [2612.18815v1](https://arxiv.org/abs/2612.18815v1) |
+| 10 | When Does a Learned Residual Help a Physics-Based EKF? A Lea... | Vishnu Rudrasamudram, Prathamesh Dinesh ... | [2612.18814v1](https://arxiv.org/abs/2612.18814v1) |
+| 11 | SLEEVE: Robot-Gated Interventions from Critic Value Trends i... | Karyna Volokhatiuk, Miguel Angel Rogel G... | [2612.18798v1](https://arxiv.org/abs/2612.18798v1) |
+| 12 | Dynamic Whole-Body Optimization for Humanoid Heavy Lifting: ... | Nicholas Adrian, Charles Khazoom, Shubha... | [2612.18778v1](https://arxiv.org/abs/2612.18778v1) |
+| 13 | Highly Stretchable Additively Manufactured Capacitive Proxim... | Mohammad Alshawabkeh, Hosam Alagi, Stefa... | [2612.18760v1](https://arxiv.org/abs/2612.18760v1) |
+| 14 | LiveSpace: Online Spatial Memory and Real-Time Reasoning for... | Youngbeom Yoo, Seoung Wug Oh, Seon Joo K... | [2612.18693v1](https://arxiv.org/abs/2612.18693v1) |
+| 15 | CoSeek: Belief-Guided Regional Coordination for Decentralize... | Zihao Mao, Yunkai Li, Siyuan Chen, Guo C... | [2612.18679v1](https://arxiv.org/abs/2612.18679v1) |
 
 ---
 
@@ -179,21 +179,21 @@
 
 | # | 标题 | 作者 | arXiv |
 |---|------|------|-------|
-| 1 | Conferencing Tokens: Learning Compact Human Representations ... | Jun Xu, Sujing Li, Zhengxue Cheng, Rongh... | [2612.07389v1](https://arxiv.org/abs/2612.07389v1) |
-| 2 | Trade-off Experiments in Efficient Blind Video Quality Asses... | Sungman Hong | [2612.07235v1](https://arxiv.org/abs/2612.07235v1) |
-| 3 | DAR-Dub: A Multi-Agent Director-Actor-Reviewer Framework for... | Qinglei Wang, Fan Yang, Yuhang Cheng, Li... | [2612.06997v1](https://arxiv.org/abs/2612.06997v1) |
-| 4 | Catch Unauthorized Identity Synthesis Anywhere: Non-Intrusiv... | Xincheng Wang, Jun Jia, Hanchi Sun, Wei ... | [2612.06762v1](https://arxiv.org/abs/2612.06762v1) |
-| 5 | Flow-Matching-Based Wireless Video Transmission With Late-In... | Jingwen Fu, Ming Xiao, Mikael Skoglund, ... | [2612.05718v1](https://arxiv.org/abs/2612.05718v1) |
-| 6 | REMAIN: Remembering Past the Context in Streaming Egocentric... | An-Kai Chen, Yi-Chun Chang, Cheng-Han Ch... | [2612.05562v1](https://arxiv.org/abs/2612.05562v1) |
-| 7 | CoTAC: Codec-Prior-Guided Token Triage and Compression for S... | Yinghao Zeng, Qianyu Wang, Yuanchao Bai,... | [2612.05248v2](https://arxiv.org/abs/2612.05248v2) |
-| 8 | WikiVideoQA: Linking Videos to Encyclopedic Knowledge | Marco Morini, Tobia Poppi, Sara Sarto, F... | [2612.04507v1](https://arxiv.org/abs/2612.04507v1) |
-| 9 | D-FCGS++: Enhanced Feedforward Compression of Dynamic Gaussi... | Zhengxue Cheng, Tingxi Chen, Wenkang Zha... | [2612.04449v1](https://arxiv.org/abs/2612.04449v1) |
-| 10 | Rebalance to Retrieve: Closed-Loop Semantic Supplementation ... | Guangyuan Dong, Xuanbo Su, Yufei Luo, Ha... | [2612.04324v1](https://arxiv.org/abs/2612.04324v1) |
-| 11 | On Anti-Collusion Codes with Partial Traceability for Multim... | Hongna Yang, Yujie Gu, Yiwei Zhang, Henk... | [2612.03930v1](https://arxiv.org/abs/2612.03930v1) |
-| 12 | MedInstructBench: Vision-Audio-Language Benchmark Towards Pr... | Zihao Chen, Frédéric Li, Falco Lentzsch,... | [2612.03656v1](https://arxiv.org/abs/2612.03656v1) |
-| 13 | LatentDuet: Streaming Autoregressive Video with Edge Generat... | Hao Zhou, Hongxin Zhang, Ziyang Xu, Chen... | [2612.02544v1](https://arxiv.org/abs/2612.02544v1) |
-| 14 | Mureka-Synth: Unified Zero-Shot Synthesis of Singing Voices ... | Yijin Xing, Jianyi Chen, Changhao Jiang,... | [2612.01613v1](https://arxiv.org/abs/2612.01613v1) |
-| 15 | Recall Before Glimpse: A Memory-based Device-Cloud Collabora... | Yihe Weng, Xichong Zhang, Yin Xu, He Sun... | [2612.01295v1](https://arxiv.org/abs/2612.01295v1) |
+| 1 | WorldTriage: Typed Evidence Repair for Multimodal World Mode... | Yupeng Tang | [2612.18338v1](https://arxiv.org/abs/2612.18338v1) |
+| 2 | "I Know My Method, but Not How to Show It": Human-AI Collabo... | Hayley Y. W. Gu, Pangjing Wu, Ye Jia, Xu... | [2612.18193v1](https://arxiv.org/abs/2612.18193v1) |
+| 3 | StemCue: Editor-Controlled Video-to-Audio Generation with Pe... | Jiu Feng, Eric Hoehn, Nikola Medic, Luca... | [2612.17710v1](https://arxiv.org/abs/2612.17710v1) |
+| 4 | MM-SkillBench & MM-SkillRouter: Benchmarking and Routing Mul... | Siqi Wan, Jingwen Chen, Yehao Li, Yingwe... | [2612.17174v1](https://arxiv.org/abs/2612.17174v1) |
+| 5 | ForceEdit: Scaling Multi-Turn Image Editing to 1,000 Turns | Chia-Ming Lee, Ming-Ching Chang, Xin Li,... | [2612.16323v2](https://arxiv.org/abs/2612.16323v2) |
+| 6 | Residual Proposal Pursuit for Pre-Semantic Auditory Object I... | Zhenghao Hua, Mengqi Zhang, Zhumin Chen,... | [2612.16224v1](https://arxiv.org/abs/2612.16224v1) |
+| 7 | Spatial++: Investigations in Embodied Interaction Configurat... | Summer Chao, Dina El-Zanfaly | [2612.15248v1](https://arxiv.org/abs/2612.15248v1) |
+| 8 | Latent Geometry Compression for Spatially Intelligent Multim... | Davide Caffagni, Adrian Bulat, Alberto B... | [2612.15037v1](https://arxiv.org/abs/2612.15037v1) |
+| 9 | Pylon: Exploiting Video Codec Structure for Efficient Agenti... | Wenyan Chen, Yulin Zou, Francisco Romero... | [2612.14823v1](https://arxiv.org/abs/2612.14823v1) |
+| 10 | Editability Map-Guided Morphing for 4D Gaussian Head Avatar ... | Changmin Lee, Hyeonho Na, Kwan Yun, Juny... | [2612.14733v1](https://arxiv.org/abs/2612.14733v1) |
+| 11 | Loom: Leveraging In-situ Smart Speakers for Scalable Neural ... | Sheng Lyu, Yuemin Yu, Chenshu Wu | [2612.14390v1](https://arxiv.org/abs/2612.14390v1) |
+| 12 | AgenticVBench Pro: Can AI Agents Deliver Real Post-Productio... | Zongheng Cao, Xiatao Sun, Jiaxuan Luo, C... | [2612.14340v1](https://arxiv.org/abs/2612.14340v1) |
+| 13 | Towards Fine-Grained Scalable Video Compression | Siyue Teng, Ge Gao, Fan Zhang, David Bul... | [2612.14173v1](https://arxiv.org/abs/2612.14173v1) |
+| 14 | PCMF: Turning Visual Context into Persistent Evidence with S... | Xianhui Lu, Guangyi Deng, Jinghao Wei, J... | [2612.14088v1](https://arxiv.org/abs/2612.14088v1) |
+| 15 | VESPA: Voice-flexible Ensemble Separation via Pitch-informed... | Junyoung Koh, Jungwoo Kim, Thomas Sesmat... | [2612.13907v1](https://arxiv.org/abs/2612.13907v1) |
 
 ---
 
@@ -215,21 +215,21 @@
 
 | # | 标题 | 作者 | arXiv |
 |---|------|------|-------|
-| 1 | Predicting Final Model Behavior with Function Coordinates is... | George Stoica, Yashas Samaga, Ali Farhad... | [2612.07984v1](https://arxiv.org/abs/2612.07984v1) |
-| 2 | Manifold-Weighted Neural Networks | Junyu Ren, Lek-Heng Lim | [2612.07950v1](https://arxiv.org/abs/2612.07950v1) |
-| 3 | PANAME: An Open-Source Library for Evaluating the Privacy of... | Raphaël Couronné, Nicolas Berkouk, Benoî... | [2612.07943v1](https://arxiv.org/abs/2612.07943v1) |
-| 4 | BioGait: Biomechanically Informed Spatiotemporal Representat... | Jinrui Fang, Mingke Tian, Zijie Liu, Zih... | [2612.07929v1](https://arxiv.org/abs/2612.07929v1) |
-| 5 | Sparse Autoencoder Features Causally Influence Active-Site T... | Amartya Hatua, Ashley Nicole Babjac, Adr... | [2612.07896v1](https://arxiv.org/abs/2612.07896v1) |
-| 6 | Context-Aware Generative Imputation for Robust Multimodal Le... | Jungwon Choi, Juho Lee | [2612.07894v1](https://arxiv.org/abs/2612.07894v1) |
-| 7 | Distributionally Robust Quantum Kernel Learning under Finite... | Duong The Do, Duong Tung Nguyen | [2612.07891v1](https://arxiv.org/abs/2612.07891v1) |
-| 8 | EIDORA: The Embedding Space Explorer for Collection Data | Tillmann Ohm | [2612.07877v1](https://arxiv.org/abs/2612.07877v1) |
-| 9 | PathoVERA: Learning and Using Visual Evidence for Generaliza... | Sameer Ambekar, Gexin Huang, Myeongkyun ... | [2612.07869v1](https://arxiv.org/abs/2612.07869v1) |
-| 10 | Transparent Where It Matters Most: Combining Interpretable a... | Albert Dorador, Christophe Pérignon, Flo... | [2612.07865v1](https://arxiv.org/abs/2612.07865v1) |
-| 11 | Learned Behavior as Ambient Authority: Confining Cross-Conte... | Faouzi El Yagoubi, Alejandro Quintero, R... | [2612.07857v1](https://arxiv.org/abs/2612.07857v1) |
-| 12 | Beyond Character Recognition: A Multi-Featured Handwriting D... | Mehmet Tutar, Serdar Ciftci | [2612.07856v1](https://arxiv.org/abs/2612.07856v1) |
-| 13 | Lattice $φ^4$ theory from neural networks | Vishnu Jejjala, Brandon Robinson | [2612.07855v1](https://arxiv.org/abs/2612.07855v1) |
-| 14 | Unifying Reasoning and Planning through Energy Minimization | Adrian Rodriguez, Angelica Kim, Yunhui G... | [2612.07853v1](https://arxiv.org/abs/2612.07853v1) |
-| 15 | PhysioBind: Multimodal Alignment and Generation of 3D Keypoi... | Md Shadman Aadeeb, Riasat Azim, Swakkhar... | [2612.07834v1](https://arxiv.org/abs/2612.07834v1) |
+| 1 | EigenMark : Robust and Undetectable Image Watermarking | Syamantak Kumar, Brian Jiang, Noah Golow... | [2612.19030v1](https://arxiv.org/abs/2612.19030v1) |
+| 2 | Paradifferential Neural Operators: Better Call Bony for Non-... | Daniel Sanchez, Tolga Birdal, Stefanos Z... | [2612.19029v1](https://arxiv.org/abs/2612.19029v1) |
+| 3 | HarnessKG: Evolving Hypergraph Memory for LLM Context Engine... | João Viterbo Vieira, José P. Carvalho, A... | [2612.19018v1](https://arxiv.org/abs/2612.19018v1) |
+| 4 | SSTC: Towards a Fundamental Understanding of Sample-Specific... | Jianyao Yin, Luca Arnaboldi, Pascal Berr... | [2612.19015v1](https://arxiv.org/abs/2612.19015v1) |
+| 5 | L2Ofor2SP: Learning-to-Optimize for Two-stage Stochastic Pro... | Lidiia Shchichko, Satyaveer S. Chauhan, ... | [2612.18998v1](https://arxiv.org/abs/2612.18998v1) |
+| 6 | Topology Governs Steerability: Geometry and Causal Control o... | Vishal Das, Vivek Khetan | [2612.18975v1](https://arxiv.org/abs/2612.18975v1) |
+| 7 | TAME: Training-Free Approximate Multiplier Error Compensatio... | Chang Meng, Xiangfei Hu, Yuyang Ye, Nirv... | [2612.18973v1](https://arxiv.org/abs/2612.18973v1) |
+| 8 | Stochastic Subspace Descent Algorithms for Non-Convex Black-... | Ayan Kumar Dutta, Ketan Rajawat | [2612.18971v1](https://arxiv.org/abs/2612.18971v1) |
+| 9 | Forgetting in Continual Kernel Ridge Regression with a Fixed... | Sean Hung, Adrian Candocia, Mark Davenpo... | [2612.18964v1](https://arxiv.org/abs/2612.18964v1) |
+| 10 | Stein-Bregman Transport: A Unified Theory of Diffusion, Indu... | Rui Wang | [2612.18959v1](https://arxiv.org/abs/2612.18959v1) |
+| 11 | The Scar of RL: Membership Inference Attack for Reasoning Mo... | Ilia Mahrooghi, Emmanuel Abbe, Antoine B... | [2612.18954v1](https://arxiv.org/abs/2612.18954v1) |
+| 12 | PINE: Learning Humanoid State Estimation from Collocation Po... | Seokju Lee, Jeongtae Lee, Jeonghyeok Lim... | [2612.18951v1](https://arxiv.org/abs/2612.18951v1) |
+| 13 | Best Arm Identification with Biased Contexts | James Cheshire, Stephan Clémençon | [2612.18944v1](https://arxiv.org/abs/2612.18944v1) |
+| 14 | Traveling Light: A Bayesian Optimization Layer for Parallel ... | Shengbo Wang, Ke Li | [2612.18909v1](https://arxiv.org/abs/2612.18909v1) |
+| 15 | cNODE: A Continuous-Time Neural ODE Transformer for Early Se... | Yiran Wang, Jihoon Kim | [2612.18908v1](https://arxiv.org/abs/2612.18908v1) |
 
 ---
 
@@ -251,21 +251,21 @@
 
 | # | 标题 | 作者 | arXiv |
 |---|------|------|-------|
-| 1 | AOPSI: Assisted On-Policy Self-Improvement for World Action ... | Jaden Park, Yiqun Mei, Yong Jae Lee, Shr... | [2612.07980v1](https://arxiv.org/abs/2612.07980v1) |
-| 2 | PANAME: An Open-Source Library for Evaluating the Privacy of... | Raphaël Couronné, Nicolas Berkouk, Benoî... | [2612.07943v1](https://arxiv.org/abs/2612.07943v1) |
-| 3 | Denoising Predictive Coding: End-to-End Generative World Mod... | Dongwon Kim, Yeho Gwon, Gawon Seo, Ying ... | [2612.07941v1](https://arxiv.org/abs/2612.07941v1) |
-| 4 | UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof O... | Xinyu Guo, Zelin Zhao, Cassie S. Mitchel... | [2612.07926v1](https://arxiv.org/abs/2612.07926v1) |
-| 5 | Formatting Instructions For Workshop on Neural Network Artif... | Amartya Hatua | [2612.07921v1](https://arxiv.org/abs/2612.07921v1) |
-| 6 | AI Agents Can Self-Govern | Davide Paglieri, Dmitry Nikulin, Michael... | [2612.07908v1](https://arxiv.org/abs/2612.07908v1) |
-| 7 | Sparse Autoencoder Features Causally Influence Active-Site T... | Amartya Hatua, Ashley Nicole Babjac, Adr... | [2612.07896v1](https://arxiv.org/abs/2612.07896v1) |
-| 8 | Context-Aware Generative Imputation for Robust Multimodal Le... | Jungwon Choi, Juho Lee | [2612.07894v1](https://arxiv.org/abs/2612.07894v1) |
-| 9 | No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents | Yi-Chia Chen, Simon Frieder | [2612.07885v1](https://arxiv.org/abs/2612.07885v1) |
-| 10 | General-purpose language models predict variant effects acro... | Yanjie Huang, Mengyan Chen, Yunpeng Xia,... | [2612.07874v1](https://arxiv.org/abs/2612.07874v1) |
-| 11 | PathoVERA: Learning and Using Visual Evidence for Generaliza... | Sameer Ambekar, Gexin Huang, Myeongkyun ... | [2612.07869v1](https://arxiv.org/abs/2612.07869v1) |
-| 12 | Learned Behavior as Ambient Authority: Confining Cross-Conte... | Faouzi El Yagoubi, Alejandro Quintero, R... | [2612.07857v1](https://arxiv.org/abs/2612.07857v1) |
-| 13 | Unifying Reasoning and Planning through Energy Minimization | Adrian Rodriguez, Angelica Kim, Yunhui G... | [2612.07853v1](https://arxiv.org/abs/2612.07853v1) |
-| 14 | Beyond Pixels: Grounding Video World Models with State-Centr... | Alyx Liao, Vaclav Volhejn, Amelie Royer | [2612.07837v1](https://arxiv.org/abs/2612.07837v1) |
-| 15 | Misconceptions in CS Students' Mental Models of AI Code Comp... | Rahad Arman Nabid, Mounika Ravi Hospet, ... | [2612.07827v1](https://arxiv.org/abs/2612.07827v1) |
+| 1 | SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reco... | Qinpei Luo, Ruichun Ma, Xinyu Zhang, Lil... | [2612.19037v1](https://arxiv.org/abs/2612.19037v1) |
+| 2 | PLAMI: Efficient Robot Agents for Long-Horizon Manipulation | Sara Pieri, Paul Pacaud, Josef Sivic, Sh... | [2612.19034v1](https://arxiv.org/abs/2612.19034v1) |
+| 3 | Beyond Compliance: Norm Internalisation in Multi-Agent Syste... | Yining Yuan, Weiru Liu, Nirav Ajmeri | [2612.19031v1](https://arxiv.org/abs/2612.19031v1) |
+| 4 | EigenMark : Robust and Undetectable Image Watermarking | Syamantak Kumar, Brian Jiang, Noah Golow... | [2612.19030v1](https://arxiv.org/abs/2612.19030v1) |
+| 5 | A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Ec... | Dheeraj Vattikonda, Michael Noukhovitch,... | [2612.19026v1](https://arxiv.org/abs/2612.19026v1) |
+| 6 | PolyCoSci: A Recurrent Agent Harness for Polymer Discovery w... | Guoyue Xu, Renzheng Zhang, Yuhan Liu, So... | [2612.19022v1](https://arxiv.org/abs/2612.19022v1) |
+| 7 | HarnessKG: Evolving Hypergraph Memory for LLM Context Engine... | João Viterbo Vieira, José P. Carvalho, A... | [2612.19018v1](https://arxiv.org/abs/2612.19018v1) |
+| 8 | Mathematica Incognita: Characterizing Open-Ended Mathematica... | Sabrina Reguyal, Noah D. Goodman | [2612.19017v1](https://arxiv.org/abs/2612.19017v1) |
+| 9 | SSTC: Towards a Fundamental Understanding of Sample-Specific... | Jianyao Yin, Luca Arnaboldi, Pascal Berr... | [2612.19015v1](https://arxiv.org/abs/2612.19015v1) |
+| 10 | Topology Governs Steerability: Geometry and Causal Control o... | Vishal Das, Vivek Khetan | [2612.18975v1](https://arxiv.org/abs/2612.18975v1) |
+| 11 | Targeted Neuron Editing Reduces Group Performance Gaps in Tr... | Jehad A. Yasin, Tamam Alsarhan | [2612.18958v1](https://arxiv.org/abs/2612.18958v1) |
+| 12 | Containing Rogue AI Swarms with Defender Agents | Reworr, Sree Sharvesh, Sid Black, Asa Co... | [2612.18956v1](https://arxiv.org/abs/2612.18956v1) |
+| 13 | When Should a NOVA Classifier Abstain? Benchmarking Model Un... | Saqib Hussain Bangash, Tanzeel Abbas, Mu... | [2612.18949v1](https://arxiv.org/abs/2612.18949v1) |
+| 14 | Agentic Intelligence at the Edge: Lifecycles, Orchestration,... | Suhib Bani Melhem, Muhammed Golec, Abdul... | [2612.18928v1](https://arxiv.org/abs/2612.18928v1) |
+| 15 | TRACER: Dual Evidence Modeling for Generalizable Image Forge... | Shiyun Lang, Haisu Guan, Yuliang Liu | [2612.18922v1](https://arxiv.org/abs/2612.18922v1) |
 
 ---
 
