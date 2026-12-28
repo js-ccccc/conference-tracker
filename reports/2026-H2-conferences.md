@@ -1,6 +1,6 @@
 # 2026年下半年计算机顶会信息报告
 
-> 自动生成时间：2026-12-21 04:19:33
+> 自动生成时间：2026-12-28 05:03:11
 > 数据来源：arXiv（预印本检索）、OpenAlex（机构补全）
 
 ---
@@ -251,21 +251,21 @@
 
 | # | 标题 | 作者 | arXiv |
 |---|------|------|-------|
-| 1 | Same Explanations, Opposite Effects: How Data Construction S... | Dingyang Lin, Chenglong Wang, Yingfeng L... | [2612.31173v1](https://arxiv.org/abs/2612.31173v1) |
-| 2 | Learning EEG Structure in Its Native Coordinates: Operator-P... | Honglin Li, Ang Li, Haifeng Liu, Longjie... | [2612.31108v1](https://arxiv.org/abs/2612.31108v1) |
-| 3 | SAE-Locked LoRA: Edit-Specific Sparse-Feature Gradient Routi... | Rifat Rafiuddin, Faria Zarin Subah | [2612.31107v1](https://arxiv.org/abs/2612.31107v1) |
-| 4 | GO-KGC: A Family of Compact Open LLMs for Knowledge Graph Ex... | Fina Polat, Ilaria Tiddi, Paul Groth | [2612.31092v1](https://arxiv.org/abs/2612.31092v1) |
-| 5 | Multiple frozen encoders with language nuisance projection a... | Mubashra Fayyaz, Rauf Ahmed Shams Malick | [2612.31077v1](https://arxiv.org/abs/2612.31077v1) |
-| 6 | DARTCache: Dual-Stage Temporal Reuse Planning for Efficient ... | Yiming Liu, Ben Wan, Jinbao Xue, Hui Che... | [2612.31063v1](https://arxiv.org/abs/2612.31063v1) |
-| 7 | State-Space, Attention or Hybrid? PRIMA: A Family of Foundat... | Arturo Fiorellini-Bernardis, Sebastien B... | [2612.31051v1](https://arxiv.org/abs/2612.31051v1) |
-| 8 | PG-SB: Benchmarking Schema Discovery for Property Graphs | Sophia Sideri, Georgia Troullinou, Elisj... | [2612.31027v1](https://arxiv.org/abs/2612.31027v1) |
-| 9 | MosaicRec: Diagnosing Specification Grounding and Set Constr... | Zhiyi Shi, Xi Zhu, Kwan Kin Chan, Weijin... | [2612.31020v1](https://arxiv.org/abs/2612.31020v1) |
-| 10 | How Do Stories Influence Online Conversations? | Joel Mire, Sophie Wu, Karina H. Halevy, ... | [2612.31017v1](https://arxiv.org/abs/2612.31017v1) |
-| 11 | LLM-based Multi-Agent Coordination for Supply Chain Disrupti... | Ge Zheng, Guangya Hao, Lea Karbevska, Al... | [2612.30988v1](https://arxiv.org/abs/2612.30988v1) |
-| 12 | One Calibration, Many Requests: Amortized Black-Box Multimod... | Mengqi He, Xin Shen, Xinyu Tian, Shu Zou... | [2612.30987v1](https://arxiv.org/abs/2612.30987v1) |
-| 13 | Which Function First? Evaluating Code LLMs for Pre-Confirmat... | Radowanul Haque, Aftab Ali, Sally McClea... | [2612.30962v1](https://arxiv.org/abs/2612.30962v1) |
-| 14 | SpatialAfford: Unified Spatial Context Parsing for 3D Afford... | Zengran Wang, Huiqun Wang, Chunjie Wang,... | [2612.30950v1](https://arxiv.org/abs/2612.30950v1) |
-| 15 | Musical Concepts in the Latent Space of Symbolic Music LLMs | Federico Simonetta, J. J. Morgado-Vega, ... | [2612.30933v1](https://arxiv.org/abs/2612.30933v1) |
+| 1 | WorldShop: Training-Free Scene Editing for Interactive World... | Kiymet Akdemir, Yusuf Dalva, Pinar Yanar... | [2612.41455v1](https://arxiv.org/abs/2612.41455v1) |
+| 2 | WAM Beats VLA on Most Tasks in a Controlled Comparison | Ying Wu, Boxuan Dong, Heshuai Li, Xuanch... | [2612.41454v1](https://arxiv.org/abs/2612.41454v1) |
+| 3 | Strongly Language-Centric Causal World Models | Shengqu Cai, Jiuhai Chen, Zhiyang Xu, Ha... | [2612.41447v1](https://arxiv.org/abs/2612.41447v1) |
+| 4 | RUA-R1: Scaling Reinforcement Learning across Heterogeneous ... | Zhexuan Xu, Yuchen Yan, Zuojun Li, Ke Ch... | [2612.41437v1](https://arxiv.org/abs/2612.41437v1) |
+| 5 | Ramulus: A Multi-Agent System for Sustained Research, from F... | Guanlin Mo, Kangke Cheng, Hu Ding | [2612.41435v1](https://arxiv.org/abs/2612.41435v1) |
+| 6 | Looped Weight-Space Programming: LLM-Written Transformers fo... | Abdelrahman Elsayed, Ahmed Heakl, Abdelr... | [2612.41432v1](https://arxiv.org/abs/2612.41432v1) |
+| 7 | MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective T... | Shabnam Hassani, Amin Nikanjam, Soroosh ... | [2612.41428v1](https://arxiv.org/abs/2612.41428v1) |
+| 8 | At the Edge of Medical Understanding: Benchmark for Predicti... | Mika Littor, Aakanksha Naik, Eric Horvit... | [2612.41423v1](https://arxiv.org/abs/2612.41423v1) |
+| 9 | Finite Groups have no Nontrivial Periodic Automorphism Tower... | Hazel Mak | [2612.41408v1](https://arxiv.org/abs/2612.41408v1) |
+| 10 | Memory in the Last Place: Stored Records for Coding Agents w... | Mehmet Iscan | [2612.41406v1](https://arxiv.org/abs/2612.41406v1) |
+| 11 | Cross-Carrier Composition Attacks: A Novel Attack Surface in... | Muchan Deng, Xiaoyu Zhang, Shuai Wang, C... | [2612.41397v1](https://arxiv.org/abs/2612.41397v1) |
+| 12 | Waterproof River: An AI Tutor for Waterproof | Dick Arends, Pim Otte, Mikołaj Pujanek, ... | [2612.41392v1](https://arxiv.org/abs/2612.41392v1) |
+| 13 | CoreCalc: A Core Sequent Calculus Tool | Jørgen Villadsen | [2612.41391v1](https://arxiv.org/abs/2612.41391v1) |
+| 14 | RSI-Galaxy: Evolve, Scale and Internalize Harness for Genera... | Yingxin Li, Mingqiao Liu, Kaiyu Jiang, Y... | [2612.41368v1](https://arxiv.org/abs/2612.41368v1) |
+| 15 | DemenCare: Caregiver-Centric Metrics and Pilot Evaluation fo... | Tyler Morris, Carter Whitworth, Jennifer... | [2612.41344v1](https://arxiv.org/abs/2612.41344v1) |
 
 ---
 
